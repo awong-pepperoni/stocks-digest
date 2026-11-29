@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26",
+  "generated": "2026-11-29",
   "meta": {
     "feed": "stocks",
     "title": "Stocks & Investing Digest",
@@ -22,10 +22,276 @@
   },
   "digests": [
     {
-      "date": "2026-11-26",
+      "date": "2026-11-29",
       "title": "Stocks & investing digest",
-      "intro_html": "<p>Both subs spent the Thanksgiving week on the same two things: Nvidia's governance and export-control troubles, and a 3.8% October PCE reading that commenters take as sealing a December hike. The Dow was reported to have erased a 1,100-point intraday loss on Wednesday while the Nasdaq Composite closed lower, and the day's most upvoted thread was a Microsoft outage story.</p>",
+      "intro_html": "<p>After the holiday week the subs shifted from Nvidia's governance to market structure and policy. The two biggest threads were 23-hour weekday trading from 6 December and a &quot;Breaking&quot; Texas data-centre story that is two weeks old. The one new hard event is a bank failure that the FDIC confirms, and the only Must know item is the Texas mis-framing.</p>",
       "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The r/stocks thread presents Texas lifting its data-centre permit freeze as breaking news, but the state's environmental regulator resumed permitting about two weeks earlier, on Abbott's notice.</strong>",
+              "html": "<p><strong>The r/stocks thread presents Texas lifting its data-centre permit freeze as breaking news, but the state's environmental regulator resumed permitting about two weeks earlier, on Abbott's notice.</strong> The Texas Tribune reported on 17 November that TCEQ had &quot;resumed its normal permit review process&quot; after Abbott's office told it, the previous Friday, that ERCOT had finished gathering data on community impacts.</p>\n<ul>\n<li><strong>Why it matters:</strong> The <a href=\"https://www.reddit.com/r/stocks/comments/1y7bopc/breaking_texas_lifts_freeze_on_1800_data_center/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a> has 3,781 points, the second highest of the run, and its replies read the move as a lame-duck rush before Gina Hinojosa takes office. The top reply (2,818 points) asks whether Abbott &quot;was just pretending&quot; until the election. Almost none of the replies discuss stocks; one asks &quot;AI stocks booming with this news?&quot; The post cites an FT report that builders are rushing for approvals before the new governor arrives, which is behind a paywall and was not checked.</li>\n<li><strong>What to watch:</strong> ERCOT's full findings go to the Public Utility Commission on 10 December and come up at its 17 December open meeting, per the Tribune. Hinojosa's inauguration on 19 January 2027 is in the <a href=\"#tips\" target=\"_blank\" rel=\"noopener noreferrer\">tracker</a>.</li>\n<li><strong>Numbers:</strong> As posted: 1,800+ projects and 474 GW of power requests under the moratorium, from a Tom's Hardware link. As reported by the Tribune: ERCOT &quot;reported receiving responses from 93% of 465 projects&quot;, and the article gives neither the 1,800 nor the 474 GW figure.</li>\n<li><strong>Caveats:</strong> The post dates the freeze to August. Coverage found in search describes an August halt and a 21 September directive that extended it to all state permits, so both dates may be right. One search result puts the resumption on Friday 13 November; the Tribune says only &quot;Friday&quot;. I did not see the order behind the resumption, only that the notice came from Abbott's office.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/\" target=\"_blank\" rel=\"noopener noreferrer\">Texas Tribune, 17 November</a>.</li>\n</ul>",
+              "text": "The r/stocks thread presents Texas lifting its data-centre permit freeze as breaking news, but the state's environmental regulator resumed permitting about two weeks earlier, on Abbott's notice. The Texas Tribune reported on 17 November that TCEQ had \"resumed its normal permit review process\" after Abbott's office told it, the previous Friday, that ERCOT had finished gathering data on community impacts. Why it matters: The thread has 3,781 points, the second highest of the run, and its replies read the move as a lame-duck rush before Gina Hinojosa takes office. The top reply (2,818 points) asks whether Abbott \"was just pretending\" until the election. Almost none of the replies discuss stocks; one asks \"AI stocks booming with this news?\" The post cites an FT report that builders are rushing for approvals before the new governor arrives, which is behind a paywall and was not checked. What to watch: ERCOT's full findings go to the Public Utility Commission on 10 December and come up at its 17 December open meeting, per the Tribune. Hinojosa's inauguration on 19 January 2027 is in the tracker . Numbers: As posted: 1,800+ projects and 474 GW of power requests under the moratorium, from a Tom's Hardware link. As reported by the Tribune: ERCOT \"reported receiving responses from 93% of 465 projects\", and the article gives neither the 1,800 nor the 474 GW figure. Caveats: The post dates the freeze to August. Coverage found in search describes an August halt and a 21 September directive that extended it to all state permits, so both dates may be right. One search result puts the resumption on Friday 13 November; the Tribune says only \"Friday\". I did not see the order behind the resumption, only that the notice came from Abbott's office. Read next: Texas Tribune, 17 November . Reported from the Texas Tribune, read directly · the \"breaking\" framing is wrong by about two weeks · the FT rush report was not checked",
+              "status": "reported",
+              "status_html": "<p><strong>Reported</strong> from the Texas Tribune, read directly · the &quot;breaking&quot; framing is wrong by about two weeks · the FT rush report was not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "texastribune.org"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Markets and macro",
+          "category": "macro",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>NYSE Arca and Nasdaq are set to start 23-hour weekday trading on Sunday 6 December, and r/stocks overwhelmingly reads it as a gift to funds over retail.</strong>",
+              "html": "<p><strong>NYSE Arca and Nasdaq are set to start 23-hour weekday trading on Sunday 6 December, and r/stocks overwhelmingly reads it as a gift to funds over retail.</strong> The post quotes an NYSE Arca memo of 10 November: an overnight session from 9 p.m. to 4 a.m. ET, a one-hour pause from 8 p.m. to 9 p.m. Monday through Thursday, and the NYSE itself keeping its hours. The top reply (3,375 points) says &quot;It is not to help us&quot;; a 329-point reply counters that &quot;Most of the swings happen after hours&quot; already; another asks whether earnings releases will move. <a href=\"https://www.reddit.com/r/stocks/comments/1y7tges/us_stock_markets_will_start_trading_23_hours_a/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "NYSE Arca and Nasdaq are set to start 23-hour weekday trading on Sunday 6 December, and r/stocks overwhelmingly reads it as a gift to funds over retail. The post quotes an NYSE Arca memo of 10 November: an overnight session from 9 p.m. to 4 a.m. ET, a one-hour pause from 8 p.m. to 9 p.m. Monday through Thursday, and the NYSE itself keeping its hours. The top reply (3,375 points) says \"It is not to help us\"; a 329-point reply counters that \"Most of the swings happen after hours\" already; another asks whether earnings releases will move. thread Reported · a search result describes NYSE Regulatory Memo RM-26-08 of 10 November with the 6 December date and the 8–9 p.m. pause; the PDF was fetched but could not be read here · Nasdaq's date is from Skadden",
+              "status": "reported",
+              "status_html": "<p>Reported · a search result describes <a href=\"https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/rule-interpretations/2026/Extended_Hours_Trading_(Arca_Equities)_(11.10.2026).pdf\" target=\"_blank\" rel=\"noopener noreferrer\">NYSE Regulatory Memo RM-26-08</a> of 10 November with the 6 December date and the 8–9 p.m. pause; the PDF was fetched but could not be read here · Nasdaq's date is from <a href=\"https://www.skadden.com/insights/publications/2026/10/nyse-arca-and-nasdaq-to-launch-extended-trading\" target=\"_blank\" rel=\"noopener noreferrer\">Skadden</a></p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "nyse.com",
+                "skadden.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The Dow was reported to have closed up 591.99 points at 50,774.94 on Friday, ending its best week since October 2022.</strong>",
+              "html": "<p><strong>The Dow was reported to have closed up 591.99 points at 50,774.94 on Friday, ending its best week since October 2022.</strong> As pasted from CNBC: S&amp;P 500 +1.6% to 7,297.49, Nasdaq Composite +2.31% to 24,129.50, both indexes up more than 5% on the week, and Anthropic up nearly 11% on the day. Replies note most of the gain came on Monday's Huang reinstatement (1,400+ Dow points), and a 23-point reply says the S&amp;P 500 is &quot;still down over 5% for the past month&quot;. <a href=\"https://www.reddit.com/r/stocks/comments/1y70fny/dow_rallies_nearly_600_points_to_close_out_best/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "The Dow was reported to have closed up 591.99 points at 50,774.94 on Friday, ending its best week since October 2022. As pasted from CNBC: S&P 500 +1.6% to 7,297.49, Nasdaq Composite +2.31% to 24,129.50, both indexes up more than 5% on the week, and Anthropic up nearly 11% on the day. Replies note most of the gain came on Monday's Huang reinstatement (1,400+ Dow points), and a 23-point reply says the S&P 500 is \"still down over 5% for the past month\". thread Reported as pasted · a search found no independent report of the 27 November closes",
+              "status": "reported",
+              "status_html": "<p>Reported as pasted · a search found no independent report of the 27 November closes</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>An r/investing post argues the equity low may be in but credit has not confirmed it, and names its own thresholds.</strong>",
+              "html": "<p><strong>An r/investing post argues the equity low may be in but credit has not confirmed it, and names its own thresholds.</strong> The poster, who discloses heavy infrastructure holdings, cites high-yield spreads widening from 266bp on 21 September to 376bp on 20 November and tightening only about 5bp on Monday's rally, and CoreWeave's 2031 notes near 74 cents. Their test is HY back under 350bp after the 9 December dot plot, against HY above 400bp for five sessions or the 10-year above 4.9%. The most specific reply, from a commenter promoting their own bond-curve service, says investment-grade names round-tripped within eight sessions while Oracle kept widening, from about 295 to 342. <a href=\"https://www.reddit.com/r/investing/comments/1y815rt/id_say_the_low_is_probably_in_but_credit_hasnt/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "An r/investing post argues the equity low may be in but credit has not confirmed it, and names its own thresholds. The poster, who discloses heavy infrastructure holdings, cites high-yield spreads widening from 266bp on 21 September to 376bp on 20 November and tightening only about 5bp on Monday's rally, and CoreWeave's 2031 notes near 74 cents. Their test is HY back under 350bp after the 9 December dot plot, against HY above 400bp for five sessions or the 10-year above 4.9%. The most specific reply, from a commenter promoting their own bond-curve service, says investment-grade names round-tripped within eight sessions while Oracle kept widening, from about 295 to 342. thread Single source · every spread, price and probability is the poster's or a commenter's",
+              "status": "single-source",
+              "status_html": "<p>Single source · every spread, price and probability is the poster's or a commenter's</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Company news and deals",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>United Fidelity Bank of Evansville, Indiana was closed on 27 November, the largest US bank failure since April 2024, and First Citizens took over its branches.</strong>",
+              "html": "<p><strong>United Fidelity Bank of Evansville, Indiana was closed on 27 November, the largest US bank failure since April 2024, and First Citizens took over its branches.</strong> The FDIC release gives about $5.9 billion in assets and $5.4 billion in deposits as of 30 September, an estimated $1.83 billion cost to the Deposit Insurance Fund, and 22 branches reopening as First Citizens. The top reply (153 points) calls it small but &quot;the 6-7th bank foreclosure in 2026&quot; and says the reaction will be &quot;the more telling story&quot;; one coverage piece counts it as the seventh. <a href=\"https://www.reddit.com/r/stocks/comments/1y80wtx/united_fidelity_bank_seized_in_biggest_us_bank/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "United Fidelity Bank of Evansville, Indiana was closed on 27 November, the largest US bank failure since April 2024, and First Citizens took over its branches. The FDIC release gives about $5.9 billion in assets and $5.4 billion in deposits as of 30 September, an estimated $1.83 billion cost to the Deposit Insurance Fund, and 22 branches reopening as First Citizens. The top reply (153 points) calls it small but \"the 6-7th bank foreclosure in 2026\" and says the reaction will be \"the more telling story\"; one coverage piece counts it as the seventh. thread Verified against the FDIC's release of 27 November · ABC7 reports First Citizens assumed only $4.5 billion of deposits, excluding \"certain brokered deposits\", which the FDIC release does not mention",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes\" target=\"_blank\" rel=\"noopener noreferrer\">the FDIC's release of 27 November</a> · ABC7 reports First Citizens assumed only $4.5 billion of deposits, excluding &quot;certain brokered deposits&quot;, which the FDIC release does not mention</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "fdic.gov"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Intel's 2025 sale of a 10% stake to the US is back in the subs through notes quoted in a federal lawsuit.</strong>",
+              "html": "<p><strong>Intel's 2025 sale of a 10% stake to the US is back in the subs through notes quoted in a federal lawsuit.</strong> As pasted from Ars Technica, a Commerce Department lawyer told Intel's CFO in August 2025 not to make the &quot;mistake of thinking that this is a negotiation&quot; and that rejection &quot;will have consequences&quot;. Replies are mostly political; a 212-point reply says the Nvidia board had no real choice either, which is unsourced. <a href=\"https://www.reddit.com/r/stocks/comments/1y7pqqw/intel_faced_a_choice_give_trump_10_or_face_the/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Intel's 2025 sale of a 10% stake to the US is back in the subs through notes quoted in a federal lawsuit. As pasted from Ars Technica, a Commerce Department lawyer told Intel's CFO in August 2025 not to make the \"mistake of thinking that this is a negotiation\" and that rejection \"will have consequences\". Replies are mostly political; a 212-point reply says the Nvidia board had no real choice either, which is unsourced. thread Reported · the shareholder suit over the stake sale exists, per Bloomberg Law (removed to federal court in April); the Ars Technica article and the quoted notes were not found",
+              "status": "reported",
+              "status_html": "<p>Reported · the shareholder suit over the stake sale exists, per <a href=\"https://news.bloomberglaw.com/litigation/intels-sale-of-10-stake-to-us-challenge-moves-to-federal-court\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg Law</a> (removed to federal court in April); the Ars Technica article and the quoted notes were not found</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "news.bloomberglaw.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>HP's FY26 Q4 beat leaned on tariff refunds, and its FY27 non-GAAP guide excludes stock-based compensation for the first time, by one poster's reading of the 8-K.</strong>",
+              "html": "<p><strong>HP's FY26 Q4 beat leaned on tariff refunds, and its FY27 non-GAAP guide excludes stock-based compensation for the first time, by one poster's reading of the 8-K.</strong> The poster's figures: PC revenue +14% on units −29%; a $0.15 per-share tariff-refund boost against $0.08 assumed; and $0.38 per share added to FY26 under the new SBC treatment, so they call the $3.15–$3.45 guide a 7–15% decline on a like-for-like basis. A commenter adds that inventory rose to $12.3 billion, funded by stretched payables. <a href=\"https://www.reddit.com/r/investing/comments/1y6gti6/hpqs_pc_revenue_rose_14_while_unit_shipments/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "HP's FY26 Q4 beat leaned on tariff refunds, and its FY27 non-GAAP guide excludes stock-based compensation for the first time, by one poster's reading of the 8-K. The poster's figures: PC revenue +14% on units −29%; a $0.15 per-share tariff-refund boost against $0.08 assumed; and $0.38 per share added to FY26 under the new SBC treatment, so they call the $3.15–$3.45 guide a 7–15% decline on a like-for-like basis. A commenter adds that inventory rose to $12.3 billion, funded by stretched payables. thread Single source · figures are the poster's reading of the release, not checked against the 8-K",
+              "status": "single-source",
+              "status_html": "<p>Single source · figures are the poster's reading of the release, not checked against the 8-K</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Practical questions",
+          "category": "practical",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>How do you handle a $10 minimum commission on small ETF buys?</strong>",
+              "html": "<p><strong>How do you handle a $10 minimum commission on small ETF buys?</strong> The top reply (34 points) points out that the fee is &quot;a one-off hit on that buy, not a yearly drag&quot;, so batching every two to three months and keeping the cash somewhere that pays interest costs little. Another says to put the buy date on the calendar first, so that &quot;waiting for $2k&quot; does not turn into waiting for a dip. A reply on international brokers says IBKR has dropped its old $10/month minimum for international accounts, which is the commenter's claim. <a href=\"https://www.reddit.com/r/investing/comments/1y86cyt/dealing_with_a_10_minimum_broker_commission_on/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "How do you handle a $10 minimum commission on small ETF buys? The top reply (34 points) points out that the fee is \"a one-off hit on that buy, not a yearly drag\", so batching every two to three months and keeping the cash somewhere that pays interest costs little. Another says to put the buy date on the calendar first, so that \"waiting for $2k\" does not turn into waiting for a dip. A reply on international brokers says IBKR has dropped its old $10/month minimum for international accounts, which is the commenter's claim. thread Reported · IBKR's terms were not checked",
+              "status": "reported",
+              "status_html": "<p>Reported · IBKR's terms were not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>What does an exchange fund actually cost you to diversify out of one stock?</strong>",
+              "html": "<p><strong>What does an exchange fund actually cost you to diversify out of one stock?</strong> Commenters agree on a seven-year lock-up and an ongoing fee; one says the large, established sponsors require about $5 million of net worth. A reply from someone who says they used one for a family office says it &quot;generally tracked the market minus fees&quot;. The catch they describe is the exit: you get a redemption basket the fund picks, still carrying embedded gains. They also say fees can eat dividends, leaving ordinary income you pay tax on from other money. <a href=\"https://www.reddit.com/r/investing/comments/1y7riak/has_anyone_used_exchange_funds_to_work_your_way/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "What does an exchange fund actually cost you to diversify out of one stock? Commenters agree on a seven-year lock-up and an ongoing fee; one says the large, established sponsors require about $5 million of net worth. A reply from someone who says they used one for a family office says it \"generally tracked the market minus fees\". The catch they describe is the exit: you get a redemption basket the fund picks, still carrying embedded gains. They also say fees can eat dividends, leaving ordinary income you pay tax on from other money. thread Reported · thresholds and terms are commenters', not checked",
+              "status": "reported",
+              "status_html": "<p>Reported · thresholds and terms are commenters', not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Apple's Stocks app measures year-to-date from the 2 January close rather than 31 December, according to a poster's side-by-side check.</strong>",
+              "html": "<p><strong>Apple's Stocks app measures year-to-date from the 2 January close rather than 31 December, according to a poster's side-by-side check.</strong> Their table for 27 November shows UNH at +4.46% in Apple against +6.45% at Yahoo and Schwab, which they trace to UNH's 1.91% move on 2 January. Another commenter says the 3-month and longer charts are also off by a day. <a href=\"https://www.reddit.com/r/stocks/comments/1y77yji/psa_apples_stocks_app_calculates_ytd_wrong_skips/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Apple's Stocks app measures year-to-date from the 2 January close rather than 31 December, according to a poster's side-by-side check. Their table for 27 November shows UNH at +4.46% in Apple against +6.45% at Yahoo and Schwab, which they trace to UNH's 1.91% move on 2 January. Another commenter says the 3-month and longer charts are also off by a day. thread Single source · not reproduced",
+              "status": "single-source",
+              "status_html": "<p>Single source · not reproduced</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Debates and theses",
+          "category": "debates",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The Situational Awareness fund's Q3 letter argues that most of the S&amp;P 500 is exposed if AI passes human intelligence, as a poster summarises it.</strong>",
+              "html": "<p><strong>The Situational Awareness fund's Q3 letter argues that most of the S&amp;P 500 is exposed if AI passes human intelligence, as a poster summarises it.</strong> The poster says the letter calls 400+ companies, Microsoft and Apple among them, exposed, after a quarter in which the fund lost 65%. Replies dismiss the messenger (259 points: &quot;The fund that blew up twice in six months?&quot;). The strongest objection (54 points) is that if 400 companies collapse, the customers paying for AI capex collapse with them. <a href=\"https://www.reddit.com/r/stocks/comments/1y7hl7x/situational_awareness_just_put_out_its_q3_letter/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "The Situational Awareness fund's Q3 letter argues that most of the S&P 500 is exposed if AI passes human intelligence, as a poster summarises it. The poster says the letter calls 400+ companies, Microsoft and Apple among them, exposed, after a quarter in which the fund lost 65%. Replies dismiss the messenger (259 points: \"The fund that blew up twice in six months?\"). The strongest objection (54 points) is that if 400 companies collapse, the customers paying for AI capex collapse with them. thread Single source · the letter was not read; the loss figure is the poster's",
+              "status": "single-source",
+              "status_html": "<p>Single source · the letter was not read; the loss figure is the poster's</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "Relief after the best week in years sits beside &quot;bull trap&quot; replies and complaints that tech-heavy portfolios barely recovered.",
+              "html": "<p>Relief after the best week in years sits beside &quot;bull trap&quot; replies and complaints that tech-heavy portfolios barely recovered. Policy threads (Intel's stake, a <a href=\"https://www.reddit.com/r/stocks/comments/1y6f2aa/trump_accounts_traded_nvidia_stock_44_times_this/\" target=\"_blank\" rel=\"noopener noreferrer\">report that Trump's accounts traded Nvidia 44 times</a>, Texas) drew more upvotes than any company's results.</p>",
+              "text": "Relief after the best week in years sits beside \"bull trap\" replies and complaints that tech-heavy portfolios barely recovered. Policy threads (Intel's stake, a report that Trump's accounts traded Nvidia 44 times , Texas) drew more upvotes than any company's results.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A pasted Bloomberg report says Nvidia Blackwell hardware, including a GB300 NVL72 rack, was installed in a Shanghai data centre linked to Alice Huang.</strong>",
+              "html": "<p><strong>A pasted Bloomberg report says Nvidia Blackwell hardware, including a GB300 NVL72 rack, was installed in a Shanghai data centre linked to Alice Huang.</strong> As pasted, the source is documents filed with Chinese regulators, including the hardware pledged as collateral for a 96 million yuan loan. A 92-point reply says Bloomberg traced the rack's serial number to Gigabyte. Another argues harm to Nvidia requires proof it knowingly evaded controls, and several replies call it &quot;two racks&quot;. It ran on both subs: <a href=\"https://www.reddit.com/r/stocks/comments/1y6t9r3/nvidia_blackwell_chips_turn_up_at_china_site_tied/\" target=\"_blank\" rel=\"noopener noreferrer\">r/stocks</a> (569 points) and <a href=\"https://www.reddit.com/r/investing/comments/1y6wcfg/not_good_for_jensen_huang_and_nvidia/\" target=\"_blank\" rel=\"noopener noreferrer\">r/investing</a> (416 points).</p>",
+              "text": "A pasted Bloomberg report says Nvidia Blackwell hardware, including a GB300 NVL72 rack, was installed in a Shanghai data centre linked to Alice Huang. As pasted, the source is documents filed with Chinese regulators, including the hardware pledged as collateral for a 96 million yuan loan. A 92-point reply says Bloomberg traced the rack's serial number to Gigabyte. Another argues harm to Nvidia requires proof it knowingly evaded controls, and several replies call it \"two racks\". It ran on both subs: r/stocks (569 points) and r/investing (416 points). Unconfirmed · searched for the Bloomberg story and found only earlier Bloomberg reports of H100/H800 and B300 servers reaching China, none naming Alice Huang or a GB300",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · searched for the Bloomberg story and found only earlier Bloomberg reports of H100/H800 and B300 servers reaching China, none naming Alice Huang or a GB300</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> stocks, investing.",
+              "html": "<p><strong>Read:</strong> stocks, investing. <strong>Sources checked:</strong> Federal Reserve (via search of its press-release pages; the feed itself was not fetched, because network commands need approval in an unattended run), Treasury (no 27 November close found; par curve not loaded), BLS (November jobs on 4 December confirmed by search of its schedule; the 10 December CPI date was not reconfirmed). Also checked: FDIC (release read), Texas Tribune (read), NYSE memo (fetched but unreadable).</p>",
+              "text": "Read: stocks, investing. Sources checked: Federal Reserve (via search of its press-release pages; the feed itself was not fetched, because network commands need approval in an unattended run), Treasury (no 27 November close found; par curve not loaded), BLS (November jobs on 4 December confirmed by search of its schedule; the 10 December CPI date was not reconfirmed). Also checked: FDIC (release read), Texas Tribune (read), NYSE memo (fetched but unreadable).",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none since 26 November.",
+              "html": "<p><strong>Announced, not discussed:</strong> none since 26 November. The Fed's only releases since then, per search, are the H.4.1 and H.15 data of 27 November, which put the effective federal funds rate at 3.88%.</p>",
+              "text": "Announced, not discussed: none since 26 November. The Fed's only releases since then, per search, are the H.4.1 and H.15 data of 27 November, which put the effective federal funds rate at 3.88%. Reported from a search result of the Fed's 2026 press releases and H.15 , not opened",
+              "status": "reported",
+              "status_html": "<p><strong>Reported</strong> from a search result of <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Fed's 2026 press releases</a> and <a href=\"https://www.federalreserve.gov/releases/h15/\" target=\"_blank\" rel=\"noopener noreferrer\">H.15</a>, not opened</p>",
+              "updated": null,
+              "sources": [
+                "Federal Reserve"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none were flagged.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none were flagged. The Burry and AI-power threads still on hot were covered on 2026-11-26 and skipped; personal-portfolio posts were left out.</p>\n<p>Both subs spent the Thanksgiving week on the same two things: Nvidia's governance and export-control troubles, and a 3.8% October PCE reading that commenters take as sealing a December hike. The Dow was reported to have erased a 1,100-point intraday loss on Wednesday while the Nasdaq Composite closed lower, and the day's most upvoted thread was a Microsoft outage story.</p>",
+              "text": "Flagged terms set aside: none were flagged. The Burry and AI-power threads still on hot were covered on 2026-11-26 and skipped; personal-portfolio posts were left out. Both subs spent the Thanksgiving week on the same two things: Nvidia's governance and export-control troubles, and a 3.8% October PCE reading that commenters take as sealing a December hike. The Dow was reported to have erased a 1,100-point intraday loss on Wednesday while the Nasdaq Composite closed lower, and the day's most upvoted thread was a Microsoft outage story.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
         {
           "heading": "Must know",
           "category": "mustknow",
@@ -4550,10 +4816,10 @@
         {
           "headline": "<strong>Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026.</strong>",
           "html": "<p><strong>Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026.</strong> Nasdaq's sessions run 4 a.m.–8 p.m. and 9 p.m.–4 a.m. ET; the opening and closing crosses stay in regular hours. Tracked because r/stocks expects thin overnight books, wide spreads and limit-only orders at most brokers.</p>",
-          "text": "Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026. Nasdaq's sessions run 4 a.m.–8 p.m. and 9 p.m.–4 a.m. ET; the opening and closing crosses stay in regular hours. Tracked because r/stocks expects thin overnight books, wide spreads and limit-only orders at most brokers. Reported from Markets Media and Nasdaq's 23/5 page · the most recent confirmation found dates from September · 2026-11-15",
+          "text": "Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026. Nasdaq's sessions run 4 a.m.–8 p.m. and 9 p.m.–4 a.m. ET; the opening and closing crosses stay in regular hours. Tracked because r/stocks expects thin overnight books, wide spreads and limit-only orders at most brokers. Reported from Markets Media and Nasdaq's 23/5 page · the most recent confirmation found dates from September · 2026-11-15 · 2026-11-29: a search result describes NYSE Regulatory Memo RM-26-08 of 10 November confirming NYSE Arca's 6 December start, with an 8–9 p.m. ET pause Monday through Thursday; the PDF could not be read here",
           "status": "reported",
-          "status_html": "<p>Reported from <a href=\"https://www.marketsmedia.com/nasdaq-aims-to-debut-23-5-trading-on-6-december-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Markets Media</a> and <a href=\"https://www.nasdaq.com/23-5-trading\" target=\"_blank\" rel=\"noopener noreferrer\">Nasdaq's 23/5 page</a> · the most recent confirmation found dates from September · 2026-11-15</p>",
-          "updated": "2026-11-15",
+          "status_html": "<p>Reported from <a href=\"https://www.marketsmedia.com/nasdaq-aims-to-debut-23-5-trading-on-6-december-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Markets Media</a> and <a href=\"https://www.nasdaq.com/23-5-trading\" target=\"_blank\" rel=\"noopener noreferrer\">Nasdaq's 23/5 page</a> · the most recent confirmation found dates from September · 2026-11-15 · 2026-11-29: a search result describes NYSE Regulatory Memo RM-26-08 of 10 November confirming NYSE Arca's 6 December start, with an 8–9 p.m. ET pause Monday through Thursday; the PDF could not be read here</p>",
+          "updated": "2026-11-29",
           "sources": [
             "marketsmedia.com",
             "nasdaq.com"
@@ -4588,13 +4854,14 @@
         {
           "headline": "<strong>Texas governor-elect Gina Hinojosa has pledged a moratorium on data-centre approvals until the Legislature passes rules, and takes office on 19 January 2027.</strong>",
           "html": "<p><strong>Texas governor-elect Gina Hinojosa has pledged a moratorium on data-centre approvals until the Legislature passes rules, and takes office on 19 January 2027.</strong> Her pre-election wording was &quot;a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature to protect Texans.&quot; The subs treat it as a driver of the 5 November sell-off in chip and neocloud stocks. A widely upvoted r/stocks claim that she will let already-permitted projects finish was not found in any coverage. Watch for an executive order after 19 January and the 2027 legislative session.</p>",
-          "text": "Texas governor-elect Gina Hinojosa has pledged a moratorium on data-centre approvals until the Legislature passes rules, and takes office on 19 January 2027. Her pre-election wording was \"a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature to protect Texans.\" The subs treat it as a driver of the 5 November sell-off in chip and neocloud stocks. A widely upvoted r/stocks claim that she will let already-permitted projects finish was not found in any coverage. Watch for an executive order after 19 January and the 2027 legislative session. Reported · States Newsroom and Reuters as syndicated by The Star · the permitted-projects claim is Unconfirmed · 2026-11-06 · 2026-11-09: a 68-point r/investing reply repeats it (\"It is NEW permitting. Existing permits are already through 2027 and part of 2028\"); still unsourced",
+          "text": "Texas governor-elect Gina Hinojosa has pledged a moratorium on data-centre approvals until the Legislature passes rules, and takes office on 19 January 2027. Her pre-election wording was \"a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature to protect Texans.\" The subs treat it as a driver of the 5 November sell-off in chip and neocloud stocks. A widely upvoted r/stocks claim that she will let already-permitted projects finish was not found in any coverage. Watch for an executive order after 19 January and the 2027 legislative session. Reported · States Newsroom and Reuters as syndicated by The Star · the permitted-projects claim is Unconfirmed · 2026-11-06 · 2026-11-09: a 68-point r/investing reply repeats it (\"It is NEW permitting. Existing permits are already through 2027 and part of 2028\"); still unsourced · 2026-11-29: Abbott's own permit pause has ended. Per the Texas Tribune of 17 November , TCEQ resumed normal permit review after a Friday notice from Abbott's office that ERCOT had finished its community-impact data gathering; ERCOT reports its findings to the PUC on 10 December. Reported",
           "status": "reported",
-          "status_html": "<p>Reported · <a href=\"https://www.newsfromthestates.com/article/gina-hinojosa-won-governors-race-what-happens-texas-data-centers-now\" target=\"_blank\" rel=\"noopener noreferrer\">States Newsroom</a> and Reuters as syndicated by <a href=\"https://www.thestar.com.my/tech/tech-news/2026/11/05/texas-data-centers-face-uncertain-future-after-hinojosa-wins-governors-race\" target=\"_blank\" rel=\"noopener noreferrer\">The Star</a> · the permitted-projects claim is <strong>Unconfirmed</strong> · 2026-11-06 · 2026-11-09: a 68-point r/investing reply repeats it (&quot;It is NEW permitting. Existing permits are already through 2027 and part of 2028&quot;); still unsourced</p>",
-          "updated": "2026-11-09",
+          "status_html": "<p>Reported · <a href=\"https://www.newsfromthestates.com/article/gina-hinojosa-won-governors-race-what-happens-texas-data-centers-now\" target=\"_blank\" rel=\"noopener noreferrer\">States Newsroom</a> and Reuters as syndicated by <a href=\"https://www.thestar.com.my/tech/tech-news/2026/11/05/texas-data-centers-face-uncertain-future-after-hinojosa-wins-governors-race\" target=\"_blank\" rel=\"noopener noreferrer\">The Star</a> · the permitted-projects claim is <strong>Unconfirmed</strong> · 2026-11-06 · 2026-11-09: a 68-point r/investing reply repeats it (&quot;It is NEW permitting. Existing permits are already through 2027 and part of 2028&quot;); still unsourced · 2026-11-29: Abbott's own permit pause has ended. Per <a href=\"https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/\" target=\"_blank\" rel=\"noopener noreferrer\">the Texas Tribune of 17 November</a>, TCEQ resumed normal permit review after a Friday notice from Abbott's office that ERCOT had finished its community-impact data gathering; ERCOT reports its findings to the PUC on 10 December. Reported</p>",
+          "updated": "2026-11-29",
           "sources": [
             "newsfromthestates.com",
-            "thestar.com.my"
+            "thestar.com.my",
+            "texastribune.org"
           ],
           "due": "2027-01-19",
           "due_label": "inauguration"
