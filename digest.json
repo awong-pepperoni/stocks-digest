@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-03",
   "meta": {
     "feed": "stocks",
     "title": "Stocks & Investing Digest",
@@ -21,6 +21,295 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-03",
+      "title": "Stocks & investing digest",
+      "intro_html": "<p>r/investing spent the run on Warren Buffett, who died on 1 December, and r/stocks on AI policy. Sanders' call to pause advanced AI drew the most upvotes, and Huang's House testimony and Amazon's cheap open-weight coding model followed. Hard news since the last entry: the Buffett death, Amazon's Ergo launch, a joint tech-company statement on post-quantum encryption, and Congress clearing a permitting bill. The Fed meets next week and November jobs are due tomorrow.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Berkshire Hathaway announced on 1 December that Warren Buffett, its chairman emeritus, had died at 96.</strong>",
+              "html": "<p><strong>Berkshire Hathaway announced on 1 December that Warren Buffett, its chairman emeritus, had died at 96.</strong> He had handed the CEO role to Greg Abel on 1 January 2026 and the chair to his son Howard in September.</p>\n<ul>\n<li><strong>Why it matters:</strong> It is the run's dominant story on r/investing: a <a href=\"https://www.reddit.com/r/investing/comments/1yanl80/thank_you_warren_buffett/\" target=\"_blank\" rel=\"noopener noreferrer\">tribute thread</a> (762 points), a <a href=\"https://www.reddit.com/r/investing/comments/1yaiv21/what_is_the_best_warren_buffett_quote_youve_heard/\" target=\"_blank\" rel=\"noopener noreferrer\">quotes thread</a> (217 points, 227 comments) and a third asking who started investing because of him. Replies are remembrance rather than market talk. The most practical exchange is about where to start: one commenter suggests chapters 8 and 20 of The Intelligent Investor, which they say Buffett recommended, and another sums his advice up as &quot;buy and hold sp500&quot;. One commenter says they learned of the death from the thread itself.</li>\n<li><strong>What to watch:</strong> Berkshire says it will honour him at the next annual meeting. Coverage quotes a KBW analyst, Meyer Shields, saying a sharp post-death pullback could let Abel buy back stock; Berkshire has announced nothing on buybacks.</li>\n<li><strong>Numbers:</strong> None were discussed on the subs. Fast Company's headline says Berkshire shares dipped, without a figure in the search result.</li>\n<li><strong>Caveats:</strong> I read the announcement only through search results quoting it, not the Business Wire page itself. No cause of death was given, per The Washington Post.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus\" target=\"_blank\" rel=\"noopener noreferrer\">Berkshire Hathaway's announcement on Business Wire</a>.</li>\n</ul>",
+              "text": "Berkshire Hathaway announced on 1 December that Warren Buffett, its chairman emeritus, had died at 96. He had handed the CEO role to Greg Abel on 1 January 2026 and the chair to his son Howard in September. Why it matters: It is the run's dominant story on r/investing: a tribute thread (762 points), a quotes thread (217 points, 227 comments) and a third asking who started investing because of him. Replies are remembrance rather than market talk. The most practical exchange is about where to start: one commenter suggests chapters 8 and 20 of The Intelligent Investor, which they say Buffett recommended, and another sums his advice up as \"buy and hold sp500\". One commenter says they learned of the death from the thread itself. What to watch: Berkshire says it will honour him at the next annual meeting. Coverage quotes a KBW analyst, Meyer Shields, saying a sharp post-death pullback could let Abel buy back stock; Berkshire has announced nothing on buybacks. Numbers: None were discussed on the subs. Fast Company's headline says Berkshire shares dipped, without a figure in the search result. Caveats: I read the announcement only through search results quoting it, not the Business Wire page itself. No cause of death was given, per The Washington Post. Read next: Berkshire Hathaway's announcement on Business Wire . Verified against Berkshire's release as quoted in search results and The Washington Post",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Berkshire's release as quoted in search results and <a href=\"https://www.washingtonpost.com/obituaries/2026/12/01/warren-buffett-homespun-investor-who-built-vast-fortune-dies-96/\" target=\"_blank\" rel=\"noopener noreferrer\">The Washington Post</a></p>",
+              "updated": null,
+              "sources": [
+                "r/investing",
+                "businesswire.com",
+                "washingtonpost.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Amazon released Ergo, an open-weight coding model, on 1 December, but r/stocks' headline claims more than Amazon's own numbers show.</strong>",
+              "html": "<p><strong>Amazon released Ergo, an open-weight coding model, on 1 December, but r/stocks' headline claims more than Amazon's own numbers show.</strong> The post says Ergo outscores Claude Opus 5.5 on DeepSWE and is 75% cheaper on input and 85% cheaper on output; the benchmark figure is from Amazon's own runs.</p>\n<ul>\n<li><strong>Why it matters:</strong> The <a href=\"https://www.reddit.com/r/stocks/comments/1yaav3x/coding_gets_cheaper_as_amazon_amzn_enters_the_ai/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a> (880 points, 221 comments) is the run's third-largest on r/stocks, and its replies read it as model commoditisation hitting Anthropic and OpenAI. The top reply (600 points) says &quot;Let them crash and burn&quot;. A 90-point reply points out that Amazon owns 14.7% of Anthropic, and another argues the cloud landlord earns either way. The strongest correction (20 points) says Ergo barely beats Opus 5.5 on DeepSWE and is &quot;much worse pretty much everywhere else&quot;, which the post's own text concedes with &quot;Claude leads on several other benchmarks&quot;.</li>\n<li><strong>What to watch:</strong> independent benchmark results, and the Turbo Mode on the Trainium3SR chip, which the post says is still to come.</li>\n<li><strong>Numbers:</strong> Claimed by Amazon, as reported: DeepSWE 74.2% against Opus 5.5 at 71.3% and GPT-6 Astra at 71.2%; 1.1 trillion total parameters with 55 billion active per token. Coverage says Moonshot's Kimi K3.1 Pro scores 77.9 on DeepSWE, so Ergo is second among open models on it. As posted: up to 450% faster in Turbo Mode. The 14.7% Anthropic stake is a commenter's figure.</li>\n<li><strong>Caveats:</strong> I did not read Amazon's model card or the Reuters article; the figures come from search results describing them. Benchmark claims are Amazon's until someone reproduces them.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.aboutamazon.com/amazon-ergo\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon's Ergo page</a>.</li>\n</ul>",
+              "text": "Amazon released Ergo, an open-weight coding model, on 1 December, but r/stocks' headline claims more than Amazon's own numbers show. The post says Ergo outscores Claude Opus 5.5 on DeepSWE and is 75% cheaper on input and 85% cheaper on output; the benchmark figure is from Amazon's own runs. Why it matters: The thread (880 points, 221 comments) is the run's third-largest on r/stocks, and its replies read it as model commoditisation hitting Anthropic and OpenAI. The top reply (600 points) says \"Let them crash and burn\". A 90-point reply points out that Amazon owns 14.7% of Anthropic, and another argues the cloud landlord earns either way. The strongest correction (20 points) says Ergo barely beats Opus 5.5 on DeepSWE and is \"much worse pretty much everywhere else\", which the post's own text concedes with \"Claude leads on several other benchmarks\". What to watch: independent benchmark results, and the Turbo Mode on the Trainium3SR chip, which the post says is still to come. Numbers: Claimed by Amazon, as reported: DeepSWE 74.2% against Opus 5.5 at 71.3% and GPT-6 Astra at 71.2%; 1.1 trillion total parameters with 55 billion active per token. Coverage says Moonshot's Kimi K3.1 Pro scores 77.9 on DeepSWE, so Ergo is second among open models on it. As posted: up to 450% faster in Turbo Mode. The 14.7% Anthropic stake is a commenter's figure. Caveats: I did not read Amazon's model card or the Reuters article; the figures come from search results describing them. Benchmark claims are Amazon's until someone reproduces them. Read next: Amazon's Ergo page . Reported from coverage of Amazon's announcement ( Crypto Briefing , DEV Community ) · the pricing percentages were not checked",
+              "status": "reported",
+              "status_html": "<p><strong>Reported</strong> from coverage of Amazon's announcement (<a href=\"https://cryptobriefing.com/amazon-ergo-ai-model-deepswe-benchmark/\" target=\"_blank\" rel=\"noopener noreferrer\">Crypto Briefing</a>, <a href=\"https://dev.to/axrisi/amazon-ergo-open-weights-model-benchmarks-price-and-license-dj4\" target=\"_blank\" rel=\"noopener noreferrer\">DEV Community</a>) · the pricing percentages were not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "aboutamazon.com",
+                "cryptobriefing.com",
+                "dev.to"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Markets and macro",
+          "category": "macro",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The yen weakened past ¥160 to the dollar, to ¥160.90, its weakest since late July, and Japan's finance minister warned of &quot;decisive action&quot;.</strong>",
+              "html": "<p><strong>The yen weakened past ¥160 to the dollar, to ¥160.90, its weakest since late July, and Japan's finance minister warned of &quot;decisive action&quot;.</strong> As pasted from The Japan Times, markets price about a 95% chance of a Bank of Japan hike at the meeting ending 18 December, and the ¥164 level triggered a joint US–Japan intervention in July. One commenter says &quot;Price didn't move&quot; after the warning; another says the 18 December decision &quot;tells you way more than the warnings do&quot;. One reply says early estimates put November headline CPI at −0.1% to −0.2%, which is unsourced. <a href=\"https://www.reddit.com/r/stocks/comments/1yb5uu9/yen_breaks_160_to_the_dollar_and_weakens_to_july/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "The yen weakened past ¥160 to the dollar, to ¥160.90, its weakest since late July, and Japan's finance minister warned of \"decisive action\". As pasted from The Japan Times, markets price about a 95% chance of a Bank of Japan hike at the meeting ending 18 December, and the ¥164 level triggered a joint US–Japan intervention in July. One commenter says \"Price didn't move\" after the warning; another says the 18 December decision \"tells you way more than the warnings do\". One reply says early estimates put November headline CPI at −0.1% to −0.2%, which is unsourced. thread Reported as pasted · not checked against Japan's Ministry of Finance or the BoJ",
+              "status": "reported",
+              "status_html": "<p>Reported as pasted · not checked against Japan's Ministry of Finance or the BoJ</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Congress has sent BAAJA, a permitting overhaul sought by the energy and tech industries, to Trump's desk, according to a pasted CNBC report that the House passed it 249–176.</strong>",
+              "html": "<p><strong>Congress has sent BAAJA, a permitting overhaul sought by the energy and tech industries, to Trump's desk, according to a pasted CNBC report that the House passed it 249–176.</strong> The bill sets statutory deadlines for environmental reviews and makes it harder to sue to block projects; Trump has said he supports it. A commenter who says they hold several of the names lists two dozen grid and power-equipment tickers to research. The most useful reply says the bill removes duplicate state and tribal reviews and makes deadlines judicially enforceable, and another says transit groups back it. <a href=\"https://www.reddit.com/r/stocks/comments/1yai6tk/house_passes_baaja_permitting_bill_sought_by/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Congress has sent BAAJA, a permitting overhaul sought by the energy and tech industries, to Trump's desk, according to a pasted CNBC report that the House passed it 249–176. The bill sets statutory deadlines for environmental reviews and makes it harder to sue to block projects; Trump has said he supports it. A commenter who says they hold several of the names lists two dozen grid and power-equipment tickers to research. The most useful reply says the bill removes duplicate state and tribal reviews and makes deadlines judicially enforceable, and another says transit groups back it. thread Reported · Senate passage by 62–33 is confirmed by Holland & Knight and World Oil ; the House vote was not found in search",
+              "status": "reported",
+              "status_html": "<p>Reported · Senate passage by 62–33 is confirmed by <a href=\"https://www.hklaw.com/en/insights/publications/2026/11/senate-passes-bipartisan-permitting-reform-package\" target=\"_blank\" rel=\"noopener noreferrer\">Holland &amp; Knight</a> and <a href=\"https://www.worldoil.com/news/2026/11/20/senate-passes-bipartisan-permitting-reform-bill-industry-calls-on-house-to-finish-the-job/\" target=\"_blank\" rel=\"noopener noreferrer\">World Oil</a>; the House vote was not found in search</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "hklaw.com",
+                "worldoil.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Eight tech companies backed a US government call to speed up the move to post-quantum encryption, and cybersecurity stocks rallied premarket.</strong>",
+              "html": "<p><strong>Eight tech companies backed a US government call to speed up the move to post-quantum encryption, and cybersecurity stocks rallied premarket.</strong> Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed. As pasted, Cloudflare was up nearly 10%, Palo Alto more than 8%, and CrowdStrike and Zscaler over 7%. An r/investing thread asking why the market doesn't care drew scepticism: the top reply (84 points) quotes &quot;Never ask a barber if you need a haircut&quot;, and another notes that a public RSA-2048 challenge number has gone unfactored, which would be proof. One commenter says Bitcoin was down 11% at $53K. <a href=\"https://www.reddit.com/r/stocks/comments/1ybsnw3/cybersecurity_stocks_surge_as_tech_giants_back/\" target=\"_blank\" rel=\"noopener noreferrer\">r/stocks</a> · <a href=\"https://www.reddit.com/r/investing/comments/1ybq2k9/why_doesnt_the_market_care_about_encryption_news/\" target=\"_blank\" rel=\"noopener noreferrer\">r/investing</a></p>",
+              "text": "Eight tech companies backed a US government call to speed up the move to post-quantum encryption, and cybersecurity stocks rallied premarket. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed. As pasted, Cloudflare was up nearly 10%, Palo Alto more than 8%, and CrowdStrike and Zscaler over 7%. An r/investing thread asking why the market doesn't care drew scepticism: the top reply (84 points) quotes \"Never ask a barber if you need a haircut\", and another notes that a public RSA-2048 challenge number has gone unfactored, which would be proof. One commenter says Bitcoin was down 11% at $53K. r/stocks · r/investing Reported for the statement and signatories, consistent across CNBC , Fortune and Al Jazeera · the NSA advisory itself was not read · share moves and the Bitcoin figure are as posted",
+              "status": "reported",
+              "status_html": "<p>Reported for the statement and signatories, consistent across <a href=\"https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a>, <a href=\"https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/\" target=\"_blank\" rel=\"noopener noreferrer\">Fortune</a> and <a href=\"https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera</a> · the NSA advisory itself was not read · share moves and the Bitcoin figure are as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "r/investing",
+                "CNBC",
+                "fortune.com",
+                "aljazeera.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Company news and deals",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Nvidia's general counsel contradicted parts of Jensen Huang's testimony, House lawmakers said, a day after Huang admitted for the first time that Nvidia chips were smuggled to China.</strong>",
+              "html": "<p><strong>Nvidia's general counsel contradicted parts of Jensen Huang's testimony, House lawmakers said, a day after Huang admitted for the first time that Nvidia chips were smuggled to China.</strong> House Foreign Affairs chair Brian Mast said Huang showed &quot;willful blindness&quot; and answered &quot;I don't recall. I don't know&quot; repeatedly; a day later he said Tim Teter's answers &quot;absolutely&quot; contradicted Huang's. Separately, Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Bloomberg, as pasted, says shares fell 3.2% to $151.72 on Wednesday. Replies on the <a href=\"https://www.reddit.com/r/stocks/comments/1yamev2/jensen_huang_had_willful_blindness_on_chips_and/\" target=\"_blank\" rel=\"noopener noreferrer\">Mast thread</a> (537 points) mostly turn it on the lawmakers. The most substantive reply argues Nvidia followed the rules as written and the failure was the administration's, while likely turning &quot;a blind eye&quot; to surging Southeast Asian imports. Also: <a href=\"https://www.reddit.com/r/investing/comments/1ybl3n1/lawmakers_say_nvidias_top_lawyer_contradicted/\" target=\"_blank\" rel=\"noopener noreferrer\">Teter thread</a>, <a href=\"https://www.reddit.com/r/stocks/comments/1ybc8m2/warren_wyden_question_whether_nvidia_changed/\" target=\"_blank\" rel=\"noopener noreferrer\">Warren–Wyden letter</a>.</p>",
+              "text": "Nvidia's general counsel contradicted parts of Jensen Huang's testimony, House lawmakers said, a day after Huang admitted for the first time that Nvidia chips were smuggled to China. House Foreign Affairs chair Brian Mast said Huang showed \"willful blindness\" and answered \"I don't recall. I don't know\" repeatedly; a day later he said Tim Teter's answers \"absolutely\" contradicted Huang's. Separately, Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Bloomberg, as pasted, says shares fell 3.2% to $151.72 on Wednesday. Replies on the Mast thread (537 points) mostly turn it on the lawmakers. The most substantive reply argues Nvidia followed the rules as written and the failure was the administration's, while likely turning \"a blind eye\" to surging Southeast Asian imports. Also: Teter thread , Warren–Wyden letter . Reported, consistent across CNBC and NBC News · these are lawmakers' accounts of closed-door sessions · the share price is as pasted · Huang's public Senate Banking hearing is today and was not covered",
+              "status": "reported",
+              "status_html": "<p>Reported, consistent across <a href=\"https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374\" target=\"_blank\" rel=\"noopener noreferrer\">NBC News</a> · these are lawmakers' accounts of closed-door sessions · the share price is as pasted · Huang's public Senate Banking hearing is today and was not covered</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "r/investing",
+                "CNBC",
+                "nbcnews.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Celsius management told a Morgan Stanley conference that weekly retail sales are below the pace needed to return to growth by December, by a poster's account.</strong>",
+              "html": "<p><strong>Celsius management told a Morgan Stanley conference that weekly retail sales are below the pace needed to return to growth by December, by a poster's account.</strong> As posted: below the $52–53 million weekly pace, the flagship brand no longer expected to outgrow the energy-drink market in 2027, a new $300 million buyback expansion, and shares down nearly 8% from the intraday high. The top reply (118 points) questions whether any energy drink is an investable thesis, and several commenters say they cut it on price. <a href=\"https://www.reddit.com/r/stocks/comments/1yba47c/celsius_celh_demand_fizzles_as_energy_drink_sales/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Celsius management told a Morgan Stanley conference that weekly retail sales are below the pace needed to return to growth by December, by a poster's account. As posted: below the $52–53 million weekly pace, the flagship brand no longer expected to outgrow the energy-drink market in 2027, a new $300 million buyback expansion, and shares down nearly 8% from the intraday high. The top reply (118 points) questions whether any energy drink is an investable thesis, and several commenters say they cut it on price. thread Single source · search found only Celsius's 2025 $300 million authorisation, not a 2026 expansion",
+              "status": "single-source",
+              "status_html": "<p>Single source · search found only Celsius's 2025 $300 million authorisation, not a 2026 expansion</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Practical questions",
+          "category": "practical",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>What does the Treasury's first nine-day bill since 2008 mean?</strong>",
+              "html": "<p><strong>What does the Treasury's first nine-day bill since 2008 mean?</strong> The best-sourced reply says it reopened a bill first issued 4 June, drew about $60 billion of bids for $15 billion (3.97x cover), and came with the cash balance near $891 billion, inside its 2026 range. The commenter adds that a 10-day bill was sold in October, and reads it as bridging a month-end gap. Two others make the same distinction: &quot;One CMB is plumbing. A run of them is a story&quot;, so watch whether maturities keep shortening. <a href=\"https://www.reddit.com/r/investing/comments/1yazdcj/the_us_treasury_9day_bill/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "What does the Treasury's first nine-day bill since 2008 mean? The best-sourced reply says it reopened a bill first issued 4 June, drew about $60 billion of bids for $15 billion (3.97x cover), and came with the cash balance near $891 billion, inside its 2026 range. The commenter adds that a 10-day bill was sold in October, and reads it as bridging a month-end gap. Two others make the same distinction: \"One CMB is plumbing. A run of them is a story\", so watch whether maturities keep shortening. thread Reported · the 19 November auction, $15 billion, 3.91% high rate, 3.97x cover, reopening and ~$891 billion balance match Newsquawk and PrimeXBT coverage, not Treasury's own results · the October 10-day bill is the commenter's",
+              "status": "reported",
+              "status_html": "<p>Reported · the 19 November auction, $15 billion, 3.91% high rate, 3.97x cover, reopening and ~$891 billion balance match <a href=\"https://www.newsquawk.com/headlines/us-sells-9-day-cmbs-at-high-rate-of-3910-bc-397x\" target=\"_blank\" rel=\"noopener noreferrer\">Newsquawk</a> and <a href=\"https://primexbt.com/news/us-treasury-sells-15-billion-in-first-nine-day-cash-bill-auction-since-2008/\" target=\"_blank\" rel=\"noopener noreferrer\">PrimeXBT</a> coverage, not Treasury's own results · the October 10-day bill is the commenter's</p>",
+              "updated": null,
+              "sources": [
+                "r/investing",
+                "newsquawk.com",
+                "primexbt.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Can you harvest a loss on a bond fund and buy it back in a month?</strong>",
+              "html": "<p><strong>Can you harvest a loss on a bond fund and buy it back in a month?</strong> Replies push back on the premise that bond funds hold still: a fund that fell 5% did so because rates rose, and if yields drop while you are out, &quot;you ate the entire tax benefit&quot;. The suggested alternative is to swap into a similar fund the same day. One reply cautions that &quot;substantially identical&quot; is the legal test and a different ticker is &quot;not a safe harbor&quot;; another reminds that the 30-day window runs both ways and counts IRA purchases and reinvested dividends. <a href=\"https://www.reddit.com/r/investing/comments/1yb9hc3/tax_loss_harvesting_strategy/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Can you harvest a loss on a bond fund and buy it back in a month? Replies push back on the premise that bond funds hold still: a fund that fell 5% did so because rates rose, and if yields drop while you are out, \"you ate the entire tax benefit\". The suggested alternative is to swap into a similar fund the same day. One reply cautions that \"substantially identical\" is the legal test and a different ticker is \"not a safe harbor\"; another reminds that the 30-day window runs both ways and counts IRA purchases and reinvested dividends. thread Reported · commenters' explanations, not checked against IRS guidance",
+              "status": "reported",
+              "status_html": "<p>Reported · commenters' explanations, not checked against IRS guidance</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>How do people max a Roth IRA as a lump sum every year?</strong>",
+              "html": "<p><strong>How do people max a Roth IRA as a lump sum every year?</strong> Several commenters point out that a prior-year contribution can be made until the 15 April filing deadline, so January money can go toward the previous year while monthly saving funds the next. Others say to keep the saved money in short Treasuries such as SGOV rather than idle. <a href=\"https://www.reddit.com/r/investing/comments/1yamjsg/lump_sum_maxing_out_my_roth_for_2027/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "How do people max a Roth IRA as a lump sum every year? Several commenters point out that a prior-year contribution can be made until the 15 April filing deadline, so January money can go toward the previous year while monthly saving funds the next. Others say to keep the saved money in short Treasuries such as SGOV rather than idle. thread Reported · commenters' explanations",
+              "status": "reported",
+              "status_html": "<p>Reported · commenters' explanations</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Debates and theses",
+          "category": "debates",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Why would anyone hold a portfolio of single-family rentals?</strong>",
+              "html": "<p><strong>Why would anyone hold a portfolio of single-family rentals?</strong> The top answer (346 points) is leverage from cheap financing plus depreciation; a reply adds that depreciation lowers the basis, so the tax comes back at sale. A commenter who says they own rentals gives the clearest case against: a recent year's repairs and an eviction ran to tens of thousands, and their equities far out-earned the houses. <a href=\"https://www.reddit.com/r/investing/comments/1ybc68d/why_would_anyone_build_their_portfolio_in_single/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Why would anyone hold a portfolio of single-family rentals? The top answer (346 points) is leverage from cheap financing plus depreciation; a reply adds that depreciation lowers the basis, so the tax comes back at sale. A commenter who says they own rentals gives the clearest case against: a recent year's repairs and an eviction ran to tens of thousands, and their equities far out-earned the houses. thread Single source · figures are commenters'",
+              "status": "single-source",
+              "status_html": "<p>Single source · figures are commenters'</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>&quot;Hard to trust this bounce&quot;: a poster argues the rally is mechanical after systematic funds finished selling, with long yields near 5%.</strong>",
+              "html": "<p><strong>&quot;Hard to trust this bounce&quot;: a poster argues the rally is mechanical after systematic funds finished selling, with long yields near 5%.</strong> They say 68% of S&amp;P 500 companies talked about AI on Q3 calls while 3% quantified its earnings effect, which is unsourced. The best replies split buildout from enterprise use. One says companies have not learned to deploy it yet; the answer (96 points) is that crypto got the same promise. Another commenter says forward earnings yields above 10% make 5% Treasuries &quot;irrelevant&quot;. <a href=\"https://www.reddit.com/r/investing/comments/1ya3xs0/hard_to_trust_this_bounce_with_yields_near_5_and/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "\"Hard to trust this bounce\": a poster argues the rally is mechanical after systematic funds finished selling, with long yields near 5%. They say 68% of S&P 500 companies talked about AI on Q3 calls while 3% quantified its earnings effect, which is unsourced. The best replies split buildout from enterprise use. One says companies have not learned to deploy it yet; the answer (96 points) is that crypto got the same promise. Another commenter says forward earnings yields above 10% make 5% Treasuries \"irrelevant\". thread Single source",
+              "status": "single-source",
+              "status_html": "<p>Single source</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "The most upvoted post of the run, at 5,437 points, is Bernie Sanders preparing to declare AI a national emergency and call for a pause, per Axios.",
+              "html": "<p>The most upvoted post of the run, at 5,437 points, is <a href=\"https://www.reddit.com/r/stocks/comments/1yb0wt2/senator_bernie_sanders_will_declare_ai_a_national/\" target=\"_blank\" rel=\"noopener noreferrer\">Bernie Sanders preparing to declare AI a national emergency</a> and call for a pause, per Axios. Replies treat it as unenforceable without China (1,645 and 835 points), not as a market risk. A smaller thread asks whether the market is pricing in Democratic AI-policy risk too harshly. Buffett threads dominated r/investing, and a <a href=\"https://www.reddit.com/r/stocks/comments/1ybsz0h/on_november_20_the_sp_500_closed_116_below_its/\" target=\"_blank\" rel=\"noopener noreferrer\">poster's count</a> puts the S&amp;P 500 up 7.1% from its 20 November close, which is unchecked.</p>",
+              "text": "The most upvoted post of the run, at 5,437 points, is Bernie Sanders preparing to declare AI a national emergency and call for a pause, per Axios. Replies treat it as unenforceable without China (1,645 and 835 points), not as a market risk. A smaller thread asks whether the market is pricing in Democratic AI-policy risk too harshly. Buffett threads dominated r/investing, and a poster's count puts the S&P 500 up 7.1% from its 20 November close, which is unchecked.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> stocks, investing.",
+              "html": "<p><strong>Read:</strong> stocks, investing. <strong>Sources checked:</strong> Federal Reserve (via search; no release since 29 November found, and the feed was not fetched because network commands need approval in an unattended run), BLS (November jobs on 4 December confirmed by search of <a href=\"https://www.bls.gov/schedule/2026/12_sched.htm\" target=\"_blank\" rel=\"noopener noreferrer\">its schedule</a>), Treasury (no December par-curve figure found in search). Also checked: Berkshire's release, Amazon's Ergo coverage, Nvidia testimony coverage, the post-quantum statement, BAAJA and the nine-day bill auction.</p>",
+              "text": "Read: stocks, investing. Sources checked: Federal Reserve (via search; no release since 29 November found, and the feed was not fetched because network commands need approval in an unattended run), BLS (November jobs on 4 December confirmed by search of its schedule ), Treasury (no December par-curve figure found in search). Also checked: Berkshire's release, Amazon's Ergo coverage, Nvidia testimony coverage, the post-quantum statement, BAAJA and the nine-day bill auction.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "bls.gov"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none found.",
+              "html": "<p><strong>Announced, not discussed:</strong> none found. The Fed's December calendar lists only the 8–9 December meeting.</p>",
+              "text": "Announced, not discussed: none found. The Fed's December calendar lists only the 8–9 December meeting. Reported from a search result of the Fed's December 2026 calendar , not opened",
+              "status": "reported",
+              "status_html": "<p>Reported from a search result of <a href=\"https://www.federalreserve.gov/newsevents/2026-december.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Fed's December 2026 calendar</a>, not opened</p>",
+              "updated": null,
+              "sources": [
+                "Federal Reserve"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none were flagged.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none were flagged. Low-score posts on an Anthropic–GS data-centre letter of intent, SpaceX's Starmind constellation, Sandisk buybacks, Amazon Leo and a Salesforce reverse DCF were left out as single posts with little discussion. Personal-portfolio and pick-three posts were skipped.</p>",
+              "text": "Flagged terms set aside: none were flagged. Low-score posts on an Anthropic–GS data-centre letter of intent, SpaceX's Starmind constellation, Sandisk buybacks, Amazon Leo and a Salesforce reverse DCF were left out as single posts with little discussion. Personal-portfolio and pick-three posts were skipped.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Hot lists could not cover 2026-11-29 to 2026-12-03; official sources were checked for that window.",
+              "html": "<p>Hot lists could not cover 2026-11-29 to 2026-12-03; official sources were checked for that window.</p>",
+              "text": "Hot lists could not cover 2026-11-29 to 2026-12-03; official sources were checked for that window.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "title": "Stocks & investing digest",
@@ -4803,10 +5092,10 @@
         {
           "headline": "<strong>October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%.</strong>",
           "html": "<p><strong>October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%.</strong> BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. Next: November jobs on 4 December, November CPI on 10 December, November PPI on 15 December.</p>",
-          "text": "October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%. BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. Next: November jobs on 4 December, November CPI on 10 December, November PPI on 15 December. Verified against the BLS releases of 10 November (CPI) and 13 November (PPI) , and the dates against the BLS schedule · 2026-11-15",
+          "text": "October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%. BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. Next: November jobs on 4 December, November CPI on 10 December, November PPI on 15 December. Verified against the BLS releases of 10 November (CPI) and 13 November (PPI) , and the dates against the BLS schedule · 2026-11-15 · 2026-12-03: the 4 December 8:30 a.m. ET jobs release reconfirmed via search of the BLS December schedule",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against the BLS releases of <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\" target=\"_blank\" rel=\"noopener noreferrer\">10 November (CPI)</a> and <a href=\"https://www.bls.gov/news.release/ppi.nr0.htm\" target=\"_blank\" rel=\"noopener noreferrer\">13 November (PPI)</a>, and the dates against the <a href=\"https://www.bls.gov/schedule/news_release/\" target=\"_blank\" rel=\"noopener noreferrer\">BLS schedule</a> · 2026-11-15</p>",
-          "updated": "2026-11-15",
+          "status_html": "<p><strong>Verified</strong> against the BLS releases of <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\" target=\"_blank\" rel=\"noopener noreferrer\">10 November (CPI)</a> and <a href=\"https://www.bls.gov/news.release/ppi.nr0.htm\" target=\"_blank\" rel=\"noopener noreferrer\">13 November (PPI)</a>, and the dates against the <a href=\"https://www.bls.gov/schedule/news_release/\" target=\"_blank\" rel=\"noopener noreferrer\">BLS schedule</a> · 2026-11-15 · 2026-12-03: the 4 December 8:30 a.m. ET jobs release reconfirmed via search of the <a href=\"https://www.bls.gov/schedule/2026/12_sched.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS December schedule</a></p>",
+          "updated": "2026-12-03",
           "sources": [
             "bls.gov"
           ],
@@ -4839,6 +5128,17 @@
           ],
           "due": "2026-12-09",
           "due_label": "decision day"
+        },
+        {
+          "headline": "<strong>The Bank of Japan's policy meeting ends on 18 December, with markets pricing about a 95% chance of a hike, as pasted from The Japan Times on 3 December.</strong>",
+          "html": "<p><strong>The Bank of Japan's policy meeting ends on 18 December, with markets pricing about a 95% chance of a hike, as pasted from The Japan Times on 3 December.</strong> The yen had weakened past ¥160 to the dollar, its weakest since late July; a ¥164 level triggered a joint US–Japan intervention in July, and Japan's finance minister has warned of &quot;decisive action&quot;. An r/investing post cites an analyst poll of 61 out of 71 expecting the policy rate to go to 1.50% from 1.25%, which is unchecked. Tracked because r/stocks reads the yen through the Fed's 9 December decision.</p>",
+          "text": "The Bank of Japan's policy meeting ends on 18 December, with markets pricing about a 95% chance of a hike, as pasted from The Japan Times on 3 December. The yen had weakened past ¥160 to the dollar, its weakest since late July; a ¥164 level triggered a joint US–Japan intervention in July, and Japan's finance minister has warned of \"decisive action\". An r/investing post cites an analyst poll of 61 out of 71 expecting the policy rate to go to 1.50% from 1.25%, which is unchecked. Tracked because r/stocks reads the yen through the Fed's 9 December decision. Reported as pasted · not checked against the BoJ · 2026-12-03",
+          "status": "reported",
+          "status_html": "<p>Reported as pasted · not checked against the BoJ · 2026-12-03</p>",
+          "updated": "2026-12-03",
+          "sources": [],
+          "due": "2026-12-18",
+          "due_label": "BoJ decision"
         },
         {
           "headline": "<strong>The US-China trade truce is reported to expire on 10 January, and new tariffs of up to 20% on China, the EU and 12 other partners were reported as proposed on 25 November, &quot;probably in January at the earliest&quot;.</strong>",
@@ -5049,15 +5349,17 @@
         {
           "headline": "<strong>Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&amp;P has put the 'AA' rating on downgrade watch.</strong>",
           "html": "<p><strong>Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&amp;P has put the 'AA' rating on downgrade watch.</strong> CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November.</p>",
-          "text": "Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&P has put the 'AA' rating on downgrade watch. CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November. Verified for the resignation and interim arrangement against Nvidia's release · the WSJ account is Reported via Entrepreneur · the briefing request is Reported by Let's Data Science ; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the 8-K of 23 November ; the S&P watch (\"could downgrade within the next 90 days\", one notch) is Unconfirmed , as only a Reddit paste says it",
+          "text": "Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&P has put the 'AA' rating on downgrade watch. CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November. Verified for the resignation and interim arrangement against Nvidia's release · the WSJ account is Reported via Entrepreneur · the briefing request is Reported by Let's Data Science ; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the 8-K of 23 November ; the S&P watch (\"could downgrade within the next 90 days\", one notch) is Unconfirmed , as only a Reddit paste says it · 2026-12-03: in closed-door House interviews on 1–2 December Huang acknowledged for the first time that Nvidia chips were smuggled to China; Rep. Mast called it \"willful blindness\" and said General Counsel Tim Teter's testimony \"absolutely\" contradicted Huang's. Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Huang testifies publicly to the Senate Banking Committee on 3 December. Reported from CNBC and NBC News",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> for the resignation and interim arrangement against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia's release</a> · the WSJ account is Reported via <a href=\"https://www.entrepreneur.com/business-news/months-before-his-fall-jensen-huang-called-his-cfo-a-deer-in-the-headlights\" target=\"_blank\" rel=\"noopener noreferrer\">Entrepreneur</a> · the briefing request is Reported by <a href=\"https://letsdatascience.com/news/house-chairs-ask-nvidia-ceo-jensen-huang-for-closed-door-bri-d3ca0fdc\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a>; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm\" target=\"_blank\" rel=\"noopener noreferrer\">8-K of 23 November</a>; the S&amp;P watch (&quot;could downgrade within the next 90 days&quot;, one notch) is <strong>Unconfirmed</strong>, as only a Reddit paste says it</p>",
-          "updated": "2026-11-26",
+          "status_html": "<p><strong>Verified</strong> for the resignation and interim arrangement against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia's release</a> · the WSJ account is Reported via <a href=\"https://www.entrepreneur.com/business-news/months-before-his-fall-jensen-huang-called-his-cfo-a-deer-in-the-headlights\" target=\"_blank\" rel=\"noopener noreferrer\">Entrepreneur</a> · the briefing request is Reported by <a href=\"https://letsdatascience.com/news/house-chairs-ask-nvidia-ceo-jensen-huang-for-closed-door-bri-d3ca0fdc\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a>; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm\" target=\"_blank\" rel=\"noopener noreferrer\">8-K of 23 November</a>; the S&amp;P watch (&quot;could downgrade within the next 90 days&quot;, one notch) is <strong>Unconfirmed</strong>, as only a Reddit paste says it · 2026-12-03: in closed-door House interviews on 1–2 December Huang acknowledged for the first time that Nvidia chips were smuggled to China; Rep. Mast called it &quot;willful blindness&quot; and said General Counsel Tim Teter's testimony &quot;absolutely&quot; contradicted Huang's. Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Huang testifies publicly to the Senate Banking Committee on 3 December. Reported from <a href=\"https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374\" target=\"_blank\" rel=\"noopener noreferrer\">NBC News</a></p>",
+          "updated": "2026-12-03",
           "sources": [
             "nvidianews.nvidia.com",
             "entrepreneur.com",
             "letsdatascience.com",
-            "SEC filing"
+            "SEC filing",
+            "CNBC",
+            "nbcnews.com"
           ],
           "due": null,
           "due_label": null
