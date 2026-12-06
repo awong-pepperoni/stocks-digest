@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-06",
   "meta": {
     "feed": "stocks",
     "title": "Stocks & Investing Digest",
@@ -21,6 +21,268 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-06",
+      "title": "Stocks & investing digest",
+      "intro_html": "<p>Both subs spent the run on Friday's AI sell-off and what caused it: Nvidia's late quarterly filing, a WSJ report that OpenAI is trailing its own revenue target, and a November payrolls print below zero. Anthropic passing Meta's market value and its fast entry into the Nasdaq-100 drew the most comments. Wednesday 9 December now holds the Fed decision and Nvidia's extended filing deadline, with November CPI the next morning.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Nvidia filed a late-filing notice for its quarterly 10-Q on 4 December and disclosed material weaknesses in its internal control over financial reporting.</strong>",
+              "html": "<p><strong>Nvidia filed a late-filing notice for its quarterly 10-Q on 4 December and disclosed material weaknesses in its internal control over financial reporting.</strong> It is Nvidia's first late quarterly report since September 2006, and the company says it intends to file within the five-day extension.</p>\n<ul>\n<li><strong>Why it matters:</strong> As reported, the audit committee concluded on 3 December that management's assessment of internal controls in the last annual report, and PwC's opinion on those controls, should no longer be relied on. The notice ties the weaknesses to the board's investigation of Jensen Huang, which now also covers former sales chief Ajay Puri and possible export-control violations. The S&amp;P 500 move on Friday came mostly from this and the OpenAI report (see Markets and macro). The same week's hearings fed four more threads: a <a href=\"https://www.reddit.com/r/investing/comments/1yc2nws/cbs_commerce_sec_lutnick_deputies_impeded_5060/\" target=\"_blank\" rel=\"noopener noreferrer\">CBS report</a> that Commerce officials stalled &quot;50 or 60&quot; export probes involving Nvidia chips, a <a href=\"https://www.reddit.com/r/stocks/comments/1ycwzdd/exclusive_huang_held_a_highlevel_security/\" target=\"_blank\" rel=\"noopener noreferrer\">CNN report</a> that Huang held a Q-level clearance from 2019, and the <a href=\"https://www.reddit.com/r/stocks/comments/1yd5v42/huang_transcript_shows_nvidia_ceo_unaware_of_key/\" target=\"_blank\" rel=\"noopener noreferrer\">House transcript</a> in which, per CNBC as pasted, he said &quot;I do not recall&quot; nearly 140 times.</li>\n<li><strong>What to watch:</strong> the extended 10-Q deadline, which one outlet puts at Wednesday 9 December, the same day as the Fed decision; whether the 10-Q adds restatement language. Per the CBS paste, Senate Banking voted to subpoena Commerce Secretary Lutnick if he does not appear on 17 December.</li>\n<li><strong>Numbers:</strong> As reported: shares fell about 8% on Friday, about $280 billion of market value, and a further 1% after hours per the pasted CNBC text; down 25% in November, as pasted. As posted in a separate thread: about $139 at Friday's close.</li>\n<li><strong>Caveats:</strong> I read the notice through coverage, not on EDGAR, because network commands need approval in an unattended run. Nvidia says the weaknesses caused no misstatement of past financial statements. The r/stocks thread on the filing itself (70 points) drew little beyond &quot;first time in 20 years&quot;; the top reply on the market thread (330 points) calls it a buying opportunity, and a 92-point reply says the delay is &quot;expected for the liabilities part&quot;, which is unsourced.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q\" target=\"_blank\" rel=\"noopener noreferrer\">Axios, 4 December</a>.</li>\n</ul>",
+              "text": "Nvidia filed a late-filing notice for its quarterly 10-Q on 4 December and disclosed material weaknesses in its internal control over financial reporting. It is Nvidia's first late quarterly report since September 2006, and the company says it intends to file within the five-day extension. Why it matters: As reported, the audit committee concluded on 3 December that management's assessment of internal controls in the last annual report, and PwC's opinion on those controls, should no longer be relied on. The notice ties the weaknesses to the board's investigation of Jensen Huang, which now also covers former sales chief Ajay Puri and possible export-control violations. The S&P 500 move on Friday came mostly from this and the OpenAI report (see Markets and macro). The same week's hearings fed four more threads: a CBS report that Commerce officials stalled \"50 or 60\" export probes involving Nvidia chips, a CNN report that Huang held a Q-level clearance from 2019, and the House transcript in which, per CNBC as pasted, he said \"I do not recall\" nearly 140 times. What to watch: the extended 10-Q deadline, which one outlet puts at Wednesday 9 December, the same day as the Fed decision; whether the 10-Q adds restatement language. Per the CBS paste, Senate Banking voted to subpoena Commerce Secretary Lutnick if he does not appear on 17 December. Numbers: As reported: shares fell about 8% on Friday, about $280 billion of market value, and a further 1% after hours per the pasted CNBC text; down 25% in November, as pasted. As posted in a separate thread: about $139 at Friday's close. Caveats: I read the notice through coverage, not on EDGAR, because network commands need approval in an unattended run. Nvidia says the weaknesses caused no misstatement of past financial statements. The r/stocks thread on the filing itself (70 points) drew little beyond \"first time in 20 years\"; the top reply on the market thread (330 points) calls it a buying opportunity, and a 92-point reply says the delay is \"expected for the liabilities part\", which is unsourced. Read next: Axios, 4 December . Reported , consistent across Axios , AP via AJC and Stock Titan · the NT 10-Q itself was not read · r/stocks thread",
+              "status": "reported",
+              "status_html": "<p><strong>Reported</strong>, consistent across <a href=\"https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q\" target=\"_blank\" rel=\"noopener noreferrer\">Axios</a>, <a href=\"https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/\" target=\"_blank\" rel=\"noopener noreferrer\">AP via AJC</a> and <a href=\"https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Stock Titan</a> · the NT 10-Q itself was not read · <a href=\"https://www.reddit.com/r/stocks/comments/1yd0r98/nvidia_says_quarterly_earnings_filing_will_be/\" target=\"_blank\" rel=\"noopener noreferrer\">r/stocks thread</a></p>",
+              "updated": null,
+              "sources": [
+                "r/investing",
+                "r/stocks",
+                "axios.com",
+                "ajc.com",
+                "stocktitan.net"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>November payrolls fell by 6,000 against an expected gain of 86,000, while unemployment fell to 4.0%.</strong>",
+              "html": "<p><strong>November payrolls fell by 6,000 against an expected gain of 86,000, while unemployment fell to 4.0%.</strong> BLS also revised September and October down by a combined 78,000.</p>\n<ul>\n<li><strong>Why it matters:</strong> It is the run's top thread on r/stocks (<a href=\"https://www.reddit.com/r/stocks/comments/1ycob2z/us_payrolls_unexpectedly_fell_by_6000_in_november/\" target=\"_blank\" rel=\"noopener noreferrer\">1,083 points</a>) and also ran on <a href=\"https://www.reddit.com/r/investing/comments/1ycp8pl/november_jobs_report_minus_6000/\" target=\"_blank\" rel=\"noopener noreferrer\">r/investing</a>, and it lands four days before a Fed meeting expected to hike. The top reply (567 points) quotes the revisions; a 190-point reply reads it as &quot;a strong no&quot; to 2027 hikes while calling a December hike &quot;pretty much guaranteed&quot;. A 180-point reply prefers high rates going into a recession, so the Fed has room to cut. Another commenter points to a 61.9% participation rate, which is unchecked.</li>\n<li><strong>What to watch:</strong> the Fed decision on 9 December, which r/investing argues turns on the dot plot rather than the hike; November CPI on Thursday 10 December.</li>\n<li><strong>Numbers:</strong> Measured by BLS, as reported: −6,000 payrolls, unemployment 4.0% from 4.1%, September revised to +3,000 from +60,000 and October to +144,000 from +165,000. As pasted: average hourly earnings +0.2% on the month and 3% on the year. As reported: government −12,000, healthcare +17,000, manufacturing +13,000, and the number unemployed down 200,000 to 6.9 million.</li>\n<li><strong>Caveats:</strong> I read the figures through coverage and BLS search snippets, not the release page itself. One analysis says the unemployment drop came from fewer people counted as unemployed rather than more jobs.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.bls.gov/news.Release/empsit.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS Employment Situation</a>.</li>\n</ul>",
+              "text": "November payrolls fell by 6,000 against an expected gain of 86,000, while unemployment fell to 4.0%. BLS also revised September and October down by a combined 78,000. Why it matters: It is the run's top thread on r/stocks ( 1,083 points ) and also ran on r/investing , and it lands four days before a Fed meeting expected to hike. The top reply (567 points) quotes the revisions; a 190-point reply reads it as \"a strong no\" to 2027 hikes while calling a December hike \"pretty much guaranteed\". A 180-point reply prefers high rates going into a recession, so the Fed has room to cut. Another commenter points to a 61.9% participation rate, which is unchecked. What to watch: the Fed decision on 9 December, which r/investing argues turns on the dot plot rather than the hike; November CPI on Thursday 10 December. Numbers: Measured by BLS, as reported: −6,000 payrolls, unemployment 4.0% from 4.1%, September revised to +3,000 from +60,000 and October to +144,000 from +165,000. As pasted: average hourly earnings +0.2% on the month and 3% on the year. As reported: government −12,000, healthcare +17,000, manufacturing +13,000, and the number unemployed down 200,000 to 6.9 million. Caveats: I read the figures through coverage and BLS search snippets, not the release page itself. One analysis says the unemployment drop came from fewer people counted as unemployed rather than more jobs. Read next: BLS Employment Situation . Verified for payrolls, unemployment and revisions against the BLS release as quoted in search results and Fox Business · wage figures are as pasted",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for payrolls, unemployment and revisions against the BLS release as quoted in search results and <a href=\"https://foxbusiness.com/economy/us-jobs-report-november-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Fox Business</a> · wage figures are as pasted</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "r/investing",
+                "bls.gov",
+                "foxbusiness.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Markets and macro",
+          "category": "macro",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The S&amp;P 500 fell 1.47% on Friday even though more of its stocks rose than fell, according to an r/stocks post citing AP.</strong>",
+              "html": "<p><strong>The S&amp;P 500 fell 1.47% on Friday even though more of its stocks rose than fell, according to an r/stocks post citing AP.</strong> The poster gives closes of 7,297 for the S&amp;P 500, −2.37% for the Nasdaq and −0.77% for the Dow, with Oracle −9.4% alongside Nvidia. The pasted CNBC text adds Broadcom and AMD −8%, Micron −6% and CoreWeave −11%. The other driver was a WSJ report that OpenAI's annualized revenue stalled at about $50 billion, roughly 20% under its internal Q4 target. Replies split between &quot;buy the dip&quot; (330 points) and money moving to cash-flow companies; a 48-point reply says equal-weight RSP returned +16.57% over 12 months against SPY's +7.53%, which is unchecked. <a href=\"https://www.reddit.com/r/stocks/comments/1yd1vmc/the_sp_fell_15_on_a_day_when_more_of_its_stocks/\" target=\"_blank\" rel=\"noopener noreferrer\">breadth thread</a> · <a href=\"https://www.reddit.com/r/stocks/comments/1ycv0b0/sp_500_falls_15_nasdaq_slides_nearly_25_as/\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC paste</a></p>",
+              "text": "The S&P 500 fell 1.47% on Friday even though more of its stocks rose than fell, according to an r/stocks post citing AP. The poster gives closes of 7,297 for the S&P 500, −2.37% for the Nasdaq and −0.77% for the Dow, with Oracle −9.4% alongside Nvidia. The pasted CNBC text adds Broadcom and AMD −8%, Micron −6% and CoreWeave −11%. The other driver was a WSJ report that OpenAI's annualized revenue stalled at about $50 billion, roughly 20% under its internal Q4 target. Replies split between \"buy the dip\" (330 points) and money moving to cash-flow companies; a 48-point reply says equal-weight RSP returned +16.57% over 12 months against SPY's +7.53%, which is unchecked. breadth thread · CNBC paste Reported · the OpenAI figures are consistent across coverage of the WSJ report ; one outlet's $62 billion target is its own inference · index closes and the breadth claim are as posted",
+              "status": "reported",
+              "status_html": "<p>Reported · the OpenAI figures are consistent across <a href=\"https://stockanalysis.com/news/openai-trails-q4-revenue-targets/\" target=\"_blank\" rel=\"noopener noreferrer\">coverage of the WSJ report</a>; one outlet's $62 billion target is its own inference · index closes and the breadth claim are as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>An r/investing post argues Wednesday 9 December is the test of the November low, because the Fed's dot plot, Nvidia's extended 10-Q deadline and Broadcom and Adobe results all land that day.</strong>",
+              "html": "<p><strong>An r/investing post argues Wednesday 9 December is the test of the November low, because the Fed's dot plot, Nvidia's extended 10-Q deadline and Broadcom and Adobe results all land that day.</strong> The poster cites a QQQ low of 606.22 on 20 November, a retest at 607.74 after a hot October core PCE of 3.3%, and fed funds futures pricing a 25bp hike at about 99.6%. Two replies correct the &quot;almost to the dollar&quot; retest, since the gap is $1.52. The most useful reply adds the bond side: the 10-year at 5.08% on 3 December and the 2-year at 4.86%, almost 0.9 points above the top of the Fed's range, which it reads as markets pricing more than one hike. <a href=\"https://www.reddit.com/r/investing/comments/1ydyy0s/the_low_held_through_a_hot_pce_print_this_week/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "An r/investing post argues Wednesday 9 December is the test of the November low, because the Fed's dot plot, Nvidia's extended 10-Q deadline and Broadcom and Adobe results all land that day. The poster cites a QQQ low of 606.22 on 20 November, a retest at 607.74 after a hot October core PCE of 3.3%, and fed funds futures pricing a 25bp hike at about 99.6%. Two replies correct the \"almost to the dollar\" retest, since the gap is $1.52. The most useful reply adds the bond side: the 10-year at 5.08% on 3 December and the 2-year at 4.86%, almost 0.9 points above the top of the Fed's range, which it reads as markets pricing more than one hike. thread Single source · the 10-year's 5.08% on 3 December matches FRED's DGS10 as quoted in a search result; the 2-year and QQQ levels are unchecked · several replies call the post AI-written",
+              "status": "single-source",
+              "status_html": "<p>Single source · the 10-year's 5.08% on 3 December matches FRED's DGS10 as quoted in a search result; the 2-year and QQQ levels are unchecked · several replies call the post AI-written</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Overnight trading on Nasdaq and NYSE Arca starts at 9 p.m. ET tonight, Sunday 6 December, with limit orders only and a 20% price band.</strong>",
+              "html": "<p><strong>Overnight trading on Nasdaq and NYSE Arca starts at 9 p.m. ET tonight, Sunday 6 December, with limit orders only and a 20% price band.</strong> The post adds an 8–9 p.m. pause Monday to Thursday, unchanged regular-session hours and closing prices, and mandatory halts for corporate actions. Replies are calmer than the <a href=\"https://www.reddit.com/r/stocks/comments/1y7tges/us_stock_markets_will_start_trading_23_hours_a/\" target=\"_blank\" rel=\"noopener noreferrer\">29 November thread</a>: the top one (78 points) asks how it differs from broker overnight trading already offered, and another notes there is no opening auction at 9 p.m., so thin names &quot;could get weird&quot;. <a href=\"https://www.reddit.com/r/stocks/comments/1ydf2ro/starting_sunday_december_6_2026_at_900_pm_et/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Overnight trading on Nasdaq and NYSE Arca starts at 9 p.m. ET tonight, Sunday 6 December, with limit orders only and a 20% price band. The post adds an 8–9 p.m. pause Monday to Thursday, unchanged regular-session hours and closing prices, and mandatory halts for corporate actions. Replies are calmer than the 29 November thread : the top one (78 points) asks how it differs from broker overnight trading already offered, and another notes there is no opening auction at 9 p.m., so thin names \"could get weird\". thread Reported · the launch date and pause are in the tracker ; the price-band rule was not checked against exchange rules",
+              "status": "reported",
+              "status_html": "<p>Reported · the launch date and pause are in the <a href=\"#tips\" target=\"_blank\" rel=\"noopener noreferrer\">tracker</a>; the price-band rule was not checked against exchange rules</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Trump renewed calls for lower rates in a speech, while the poster says all 93 economists in a Reuters poll expect a 25bp hike on 9 December.</strong>",
+              "html": "<p><strong>Trump renewed calls for lower rates in a speech, while the poster says all 93 economists in a Reuters poll expect a 25bp hike on 9 December.</strong> <a href=\"https://www.reddit.com/r/stocks/comments/1yc3zhl/trump_renews_calls_for_lower_interest_rates_ahead/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a> (215 points; comments not read)</p>",
+              "text": "Trump renewed calls for lower rates in a speech, while the poster says all 93 economists in a Reuters poll expect a 25bp hike on 9 December. thread (215 points; comments not read) Single source · the Reuters poll was not checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · the Reuters poll was not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Company news and deals",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Anthropic closed at a record $121.04 on 3 December and will join the Nasdaq-100 before the open on 21 December under its fast-entry rule.</strong>",
+              "html": "<p><strong>Anthropic closed at a record $121.04 on 3 December and will join the Nasdaq-100 before the open on 21 December under its fast-entry rule.</strong> A poster says that close put Anthropic at about $1.62 trillion on all legally outstanding shares, past Meta at $1.60 trillion, but about $1.52 trillion on its accounting count, which excludes roughly 847 million shares held by a subsidiary. Nasdaq announced the inclusion on 3 December. JPMorgan, as reported, expects about $12.7 billion of index buying. The <a href=\"https://www.reddit.com/r/stocks/comments/1yc8nc1/anthropic_jumps_past_meta_at_162_trillion_trades/\" target=\"_blank\" rel=\"noopener noreferrer\">market-cap thread</a> (934 points, 518 comments) is mostly valuation scepticism: &quot;always inverse reddit&quot; (777 points), and a 549-point reply that companies with no earnings are at $2 trillion a week after listing. Replies on the <a href=\"https://www.reddit.com/r/stocks/comments/1ycclss/anthropic_to_join_nasdaq100_index_under_fastentry/\" target=\"_blank\" rel=\"noopener noreferrer\">index thread</a> say profitability was never a Nasdaq-100 criterion, and one says the weight is capped at 3x the public float. A small <a href=\"https://www.reddit.com/r/stocks/comments/1ye7h70/all_the_index_buying_of_anthropic_is_smaller_than/\" target=\"_blank\" rel=\"noopener noreferrer\">follow-up</a> argues the $12.7 billion is less than one day's trading. A reply makes the sharper point that passive funds buy at the 18 December close, which is also quad witching.</p>",
+              "text": "Anthropic closed at a record $121.04 on 3 December and will join the Nasdaq-100 before the open on 21 December under its fast-entry rule. A poster says that close put Anthropic at about $1.62 trillion on all legally outstanding shares, past Meta at $1.60 trillion, but about $1.52 trillion on its accounting count, which excludes roughly 847 million shares held by a subsidiary. Nasdaq announced the inclusion on 3 December. JPMorgan, as reported, expects about $12.7 billion of index buying. The market-cap thread (934 points, 518 comments) is mostly valuation scepticism: \"always inverse reddit\" (777 points), and a 549-point reply that companies with no earnings are at $2 trillion a week after listing. Replies on the index thread say profitability was never a Nasdaq-100 criterion, and one says the weight is capped at 3x the public float. A small follow-up argues the $12.7 billion is less than one day's trading. A reply makes the sharper point that passive funds buy at the 18 December close, which is also quad witching. Verified for the inclusion and date against coverage of Nasdaq's announcement · the closing price and both market-cap figures are as posted · the float cap is a commenter's",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for the inclusion and date against coverage of <a href=\"https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review\" target=\"_blank\" rel=\"noopener noreferrer\">Nasdaq's announcement</a> · the closing price and both market-cap figures are as posted · the float cap is a commenter's</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "news.bgov.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>S&amp;P Dow Jones Indices said on 4 December that Cheniere Energy and Roivant Sciences will join the S&amp;P 500 before the open on 21 December, replacing Alexandria Real Estate Equities and Mosaic.</strong>",
+              "html": "<p><strong>S&amp;P Dow Jones Indices said on 4 December that Cheniere Energy and Roivant Sciences will join the S&amp;P 500 before the open on 21 December, replacing Alexandria Real Estate Equities and Mosaic.</strong> The poster calls Roivant &quot;830x sales&quot; with negative net income and asks whether S&amp;P dropped its profitability test. The best reply says it did not: the test applies to companies entering the Composite 1500 from outside, and Roivant is migrating up from the MidCap 400, which is exempt. Another reply says most of Roivant's $41 million trailing revenue came in one quarter and it holds about $4.2 billion of cash. <a href=\"https://www.reddit.com/r/stocks/comments/1ydomie/cheniere_energy_lng_and_roivant_sciences_roiv_set/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "S&P Dow Jones Indices said on 4 December that Cheniere Energy and Roivant Sciences will join the S&P 500 before the open on 21 December, replacing Alexandria Real Estate Equities and Mosaic. The poster calls Roivant \"830x sales\" with negative net income and asks whether S&P dropped its profitability test. The best reply says it did not: the test applies to companies entering the Composite 1500 from outside, and Roivant is migrating up from the MidCap 400, which is exempt. Another reply says most of Roivant's $41 million trailing revenue came in one quarter and it holds about $4.2 billion of cash. thread Verified for the changes and date against S&P's release as quoted in search results · the methodology explanation and Roivant figures are commenters'",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for the changes and date against <a href=\"https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600\" target=\"_blank\" rel=\"noopener noreferrer\">S&amp;P's release</a> as quoted in search results · the methodology explanation and Roivant figures are commenters'</p>",
+              "updated": "2026-12-04",
+              "sources": [
+                "r/stocks",
+                "press.spglobal.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Samsung is reported to be in advanced talks to buy Modexus Solutions, the former Modine, for about $15 billion in cash.</strong>",
+              "html": "<p><strong>Samsung is reported to be in advanced talks to buy Modexus Solutions, the former Modine, for about $15 billion in cash.</strong> As reported by Bloomberg on 4 December, a deal could be announced as early as next week, against a market value of about $7.6 billion at Friday's close; shares rose about 65% after hours, as posted. The thread title calls the company &quot;Modeline&quot;, which is wrong. The most useful reply explains the name: Modine renamed itself Modexus in November, the talks were first reported on 13 November, and the auto business was spun off on 1 October, so a buyer gets mostly the data-centre and HVAC units. <a href=\"https://www.reddit.com/r/stocks/comments/1yd3vz8/modeline_mod_jumped_60_after_hours_as_samsung_15/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Samsung is reported to be in advanced talks to buy Modexus Solutions, the former Modine, for about $15 billion in cash. As reported by Bloomberg on 4 December, a deal could be announced as early as next week, against a market value of about $7.6 billion at Friday's close; shares rose about 65% after hours, as posted. The thread title calls the company \"Modeline\", which is wrong. The most useful reply explains the name: Modine renamed itself Modexus in November, the talks were first reported on 13 November, and the auto business was spun off on 1 October, so a buyer gets mostly the data-centre and HVAC units. thread Reported from coverage of the Bloomberg report · no company has confirmed it",
+              "status": "reported",
+              "status_html": "<p>Reported from coverage of <a href=\"https://www.newsquawk.com/headlines/samsung-005930-ks-is-reportedly-nearing-a-usd-15bln-modexus-deal-in-data-centre-push\" target=\"_blank\" rel=\"noopener noreferrer\">the Bloomberg report</a> · no company has confirmed it</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "newsquawk.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Salesforce's Q3 non-GAAP EPS rose 27%, but one poster's reading of the 10-Q says net debt rose to about $32 billion and strategic investment gains carried 37% of nine-month pretax profit.</strong>",
+              "html": "<p><strong>Salesforce's Q3 non-GAAP EPS rose 27%, but one poster's reading of the 10-Q says net debt rose to about $32 billion and strategic investment gains carried 37% of nine-month pretax profit.</strong> The poster's figures: debt from $14.4 billion to $39.3 billion since January after a $25 billion accelerated buyback that retired 14% of shares, Q3 interest expense $467 million against $67 million, and Q3 free cash flow −33%. A reply objects that EBIT itself rose 21%. The poster answers with a bridge showing pretax income excluding investment gains down $14 million year on year. Another reply sets Q3 stock pay of $990 million against free cash flow, leaving roughly the quarter's interest bill. <a href=\"https://www.reddit.com/r/investing/comments/1ycbmvl/salesforces_q3_nongaap_eps_jumped_27_yet_free/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Salesforce's Q3 non-GAAP EPS rose 27%, but one poster's reading of the 10-Q says net debt rose to about $32 billion and strategic investment gains carried 37% of nine-month pretax profit. The poster's figures: debt from $14.4 billion to $39.3 billion since January after a $25 billion accelerated buyback that retired 14% of shares, Q3 interest expense $467 million against $67 million, and Q3 free cash flow −33%. A reply objects that EBIT itself rose 21%. The poster answers with a bridge showing pretax income excluding investment gains down $14 million year on year. Another reply sets Q3 stock pay of $990 million against free cash flow, leaving roughly the quarter's interest bill. thread Single source · figures are the poster's reading of the 10-Q, not checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · figures are the poster's reading of the 10-Q, not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Practical questions",
+          "category": "practical",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Why can a strong jobs report push stocks down?</strong>",
+              "html": "<p><strong>Why can a strong jobs report push stocks down?</strong> The plainest reply: strong hiring makes further Fed hikes more likely, and higher rates lower the present value of future earnings, hitting long-duration tech hardest. The best correction says a strong print &quot;doesn't automatically mean a hike&quot;. Stronger jobs also support spending and earnings, so the reaction depends on what is priced in and on the wage detail, and &quot;Good news is bad news&quot; is &quot;a shorthand, not a rule&quot;. <a href=\"https://www.reddit.com/r/investing/comments/1yck84z/can_someone_explain_why_a_good_job_report_would/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Why can a strong jobs report push stocks down? The plainest reply: strong hiring makes further Fed hikes more likely, and higher rates lower the present value of future earnings, hitting long-duration tech hardest. The best correction says a strong print \"doesn't automatically mean a hike\". Stronger jobs also support spending and earnings, so the reaction depends on what is priced in and on the wage detail, and \"Good news is bad news\" is \"a shorthand, not a rule\". thread Reported · commenters' explanations",
+              "status": "reported",
+              "status_html": "<p>Reported · commenters' explanations</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>If a stock trades well below an announced merger payout, is the gap free money?</strong>",
+              "html": "<p><strong>If a stock trades well below an announced merger payout, is the gap free money?</strong> Replies explain that the gap is the market's price for the risk that the deal fails or the payout shrinks. A correction specific to the GoPro case: the $0.99 is the estimate after a working-capital adjustment to a $1.14 cash figure, not a cut, and holders also get a fraction of a share either way. A longer reply describes a takeover that collapsed on regulatory approval and left the stock below the pre-deal price. <a href=\"https://www.reddit.com/r/investing/comments/1ydca8t/i_thinking_i_should_buy_gopro_stock/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "If a stock trades well below an announced merger payout, is the gap free money? Replies explain that the gap is the market's price for the risk that the deal fails or the payout shrinks. A correction specific to the GoPro case: the $0.99 is the estimate after a working-capital adjustment to a $1.14 cash figure, not a cut, and holders also get a fraction of a share either way. A longer reply describes a takeover that collapsed on regulatory approval and left the stock below the pre-deal price. thread Reported · deal terms are commenters', not checked against the merger filing",
+              "status": "reported",
+              "status_html": "<p>Reported · deal terms are commenters', not checked against the merger filing</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "Both subs read Friday as an AI-trade problem rather than a macro one, and Nvidia threads are now more about governance and national security than earnings.",
+              "html": "<p>Both subs read Friday as an AI-trade problem rather than a macro one, and Nvidia threads are now more about governance and national security than earnings. Anthropic's rally drew more scepticism than enthusiasm, and passive investors' exposure through index inclusion was a recurring complaint. Several threads have replies accusing the poster of writing with AI.</p>",
+              "text": "Both subs read Friday as an AI-trade problem rather than a macro one, and Nvidia threads are now more about governance and national security than earnings. Anthropic's rally drew more scepticism than enthusiasm, and passive investors' exposure through index inclusion was a recurring complaint. Several threads have replies accusing the poster of writing with AI.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> stocks, investing.",
+              "html": "<p><strong>Read:</strong> stocks, investing. <strong>Sources checked:</strong> BLS (November jobs via search of the release and coverage), Federal Reserve (via search; no release since the 28 October statement found, and the feed was not fetched because network commands need approval in an unattended run), Treasury (the par-curve page was not reached; the 10-year's 5.08% on 3 December is from FRED's DGS10 as quoted in a search result). Also checked: Nvidia's late-filing coverage, Nasdaq's Anthropic announcement, S&amp;P's index release, the Samsung–Modexus report and the WSJ OpenAI report.</p>",
+              "text": "Read: stocks, investing. Sources checked: BLS (November jobs via search of the release and coverage), Federal Reserve (via search; no release since the 28 October statement found, and the feed was not fetched because network commands need approval in an unattended run), Treasury (the par-curve page was not reached; the 10-year's 5.08% on 3 December is from FRED's DGS10 as quoted in a search result). Also checked: Nvidia's late-filing coverage, Nasdaq's Anthropic announcement, S&P's index release, the Samsung–Modexus report and the WSJ OpenAI report.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none found.",
+              "html": "<p><strong>Announced, not discussed:</strong> none found. The Fed's next scheduled release is the 9 December decision.</p>",
+              "text": "Announced, not discussed: none found. The Fed's next scheduled release is the 9 December decision. Reported from search of the Fed's 2026 FOMC press releases , not opened",
+              "status": "reported",
+              "status_html": "<p>Reported from search of the Fed's <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/2026-press-fomc.htm\" target=\"_blank\" rel=\"noopener noreferrer\">2026 FOMC press releases</a>, not opened</p>",
+              "updated": null,
+              "sources": [
+                "Federal Reserve"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> &quot;dec&quot; is the month abbreviation in two Anthropic posts, which are covered above.",
+              "html": "<p><strong>Flagged terms set aside:</strong> &quot;dec&quot; is the month abbreviation in two Anthropic posts, which are covered above. Also left out: Samsung's US fab sites and Amazon's HBM4 talks (single posts, few comments), a Sandisk price-move thread, Ulta's buyback-versus-cash-flow post (11 comments), Huang's account of meeting Alice Huang in Beijing (covered under the Nvidia item's hearing threads), an r/stocks post on an AI-found quantum attack (0 points, the encryption story was in the last entry), and personal-situation, broker-rant and single-family-rental posts (the last was covered on 3 December).</p>",
+              "text": "Flagged terms set aside: \"dec\" is the month abbreviation in two Anthropic posts, which are covered above. Also left out: Samsung's US fab sites and Amazon's HBM4 talks (single posts, few comments), a Sandisk price-move thread, Ulta's buyback-versus-cash-flow post (11 comments), Huang's account of meeting Alice Huang in Beijing (covered under the Nvidia item's hearing threads), an r/stocks post on an AI-found quantum attack (0 points, the encryption story was in the last entry), and personal-situation, broker-rant and single-family-rental posts (the last was covered on 3 December).",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "title": "Stocks & investing digest",
@@ -570,8 +832,8 @@
             },
             {
               "headline": "<strong>Flagged terms set aside:</strong> none were flagged.",
-              "html": "<p><strong>Flagged terms set aside:</strong> none were flagged. The Burry and AI-power threads still on hot were covered on 2026-11-26 and skipped; personal-portfolio posts were left out.</p>\n<p>Both subs spent the Thanksgiving week on the same two things: Nvidia's governance and export-control troubles, and a 3.8% October PCE reading that commenters take as sealing a December hike. The Dow was reported to have erased a 1,100-point intraday loss on Wednesday while the Nasdaq Composite closed lower, and the day's most upvoted thread was a Microsoft outage story.</p>",
-              "text": "Flagged terms set aside: none were flagged. The Burry and AI-power threads still on hot were covered on 2026-11-26 and skipped; personal-portfolio posts were left out. Both subs spent the Thanksgiving week on the same two things: Nvidia's governance and export-control troubles, and a 3.8% October PCE reading that commenters take as sealing a December hike. The Dow was reported to have erased a 1,100-point intraday loss on Wednesday while the Nasdaq Composite closed lower, and the day's most upvoted thread was a Microsoft outage story.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none were flagged. The Burry and AI-power threads still on hot were covered on 2026-11-26 and skipped; personal-portfolio posts were left out.</p>",
+              "text": "Flagged terms set aside: none were flagged. The Burry and AI-power threads still on hot were covered on 2026-11-26 and skipped; personal-portfolio posts were left out.",
               "status": null,
               "status_html": null,
               "updated": null,
@@ -580,7 +842,14 @@
               "due_label": null
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Stocks & investing digest",
+      "intro_html": "<p>Both subs spent the Thanksgiving week on the same two things: Nvidia's governance and export-control troubles, and a 3.8% October PCE reading that commenters take as sealing a December hike. The Dow was reported to have erased a 1,100-point intraday loss on Wednesday while the Nasdaq Composite closed lower, and the day's most upvoted thread was a Microsoft outage story.</p>",
+      "sections": [
         {
           "heading": "Must know",
           "category": "mustknow",
@@ -5090,25 +5359,12 @@
       "lead_html": null,
       "items": [
         {
-          "headline": "<strong>October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%.</strong>",
-          "html": "<p><strong>October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%.</strong> BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. Next: November jobs on 4 December, November CPI on 10 December, November PPI on 15 December.</p>",
-          "text": "October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%. BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. Next: November jobs on 4 December, November CPI on 10 December, November PPI on 15 December. Verified against the BLS releases of 10 November (CPI) and 13 November (PPI) , and the dates against the BLS schedule · 2026-11-15 · 2026-12-03: the 4 December 8:30 a.m. ET jobs release reconfirmed via search of the BLS December schedule",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against the BLS releases of <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\" target=\"_blank\" rel=\"noopener noreferrer\">10 November (CPI)</a> and <a href=\"https://www.bls.gov/news.release/ppi.nr0.htm\" target=\"_blank\" rel=\"noopener noreferrer\">13 November (PPI)</a>, and the dates against the <a href=\"https://www.bls.gov/schedule/news_release/\" target=\"_blank\" rel=\"noopener noreferrer\">BLS schedule</a> · 2026-11-15 · 2026-12-03: the 4 December 8:30 a.m. ET jobs release reconfirmed via search of the <a href=\"https://www.bls.gov/schedule/2026/12_sched.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS December schedule</a></p>",
-          "updated": "2026-12-03",
-          "sources": [
-            "bls.gov"
-          ],
-          "due": "2026-12-04",
-          "due_label": "November jobs"
-        },
-        {
           "headline": "<strong>Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026.</strong>",
           "html": "<p><strong>Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026.</strong> Nasdaq's sessions run 4 a.m.–8 p.m. and 9 p.m.–4 a.m. ET; the opening and closing crosses stay in regular hours. Tracked because r/stocks expects thin overnight books, wide spreads and limit-only orders at most brokers.</p>",
-          "text": "Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026. Nasdaq's sessions run 4 a.m.–8 p.m. and 9 p.m.–4 a.m. ET; the opening and closing crosses stay in regular hours. Tracked because r/stocks expects thin overnight books, wide spreads and limit-only orders at most brokers. Reported from Markets Media and Nasdaq's 23/5 page · the most recent confirmation found dates from September · 2026-11-15 · 2026-11-29: a search result describes NYSE Regulatory Memo RM-26-08 of 10 November confirming NYSE Arca's 6 December start, with an 8–9 p.m. ET pause Monday through Thursday; the PDF could not be read here",
+          "text": "Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026. Nasdaq's sessions run 4 a.m.–8 p.m. and 9 p.m.–4 a.m. ET; the opening and closing crosses stay in regular hours. Tracked because r/stocks expects thin overnight books, wide spreads and limit-only orders at most brokers. Reported from Markets Media and Nasdaq's 23/5 page · the most recent confirmation found dates from September · 2026-11-15 · 2026-11-29: a search result describes NYSE Regulatory Memo RM-26-08 of 10 November confirming NYSE Arca's 6 December start, with an 8–9 p.m. ET pause Monday through Thursday; the PDF could not be read here · 2026-12-06: an r/stocks post restates the 9 p.m. Sunday start and adds limit orders only and a 20% overnight price band; the band was not checked. Delete after the launch",
           "status": "reported",
-          "status_html": "<p>Reported from <a href=\"https://www.marketsmedia.com/nasdaq-aims-to-debut-23-5-trading-on-6-december-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Markets Media</a> and <a href=\"https://www.nasdaq.com/23-5-trading\" target=\"_blank\" rel=\"noopener noreferrer\">Nasdaq's 23/5 page</a> · the most recent confirmation found dates from September · 2026-11-15 · 2026-11-29: a search result describes NYSE Regulatory Memo RM-26-08 of 10 November confirming NYSE Arca's 6 December start, with an 8–9 p.m. ET pause Monday through Thursday; the PDF could not be read here</p>",
-          "updated": "2026-11-29",
+          "status_html": "<p>Reported from <a href=\"https://www.marketsmedia.com/nasdaq-aims-to-debut-23-5-trading-on-6-december-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Markets Media</a> and <a href=\"https://www.nasdaq.com/23-5-trading\" target=\"_blank\" rel=\"noopener noreferrer\">Nasdaq's 23/5 page</a> · the most recent confirmation found dates from September · 2026-11-15 · 2026-11-29: a search result describes NYSE Regulatory Memo RM-26-08 of 10 November confirming NYSE Arca's 6 December start, with an 8–9 p.m. ET pause Monday through Thursday; the PDF could not be read here · 2026-12-06: an r/stocks post restates the 9 p.m. Sunday start and adds limit orders only and a 20% overnight price band; the band was not checked. Delete after the launch</p>",
+          "updated": "2026-12-06",
           "sources": [
             "marketsmedia.com",
             "nasdaq.com"
@@ -5119,15 +5375,28 @@
         {
           "headline": "<strong>Next Fed meeting: 8–9 December 2026. On 28 October the FOMC held the target range at 3.75–4.00% by 10–2, with Lisa Cook and Beth Hammack voting for a quarter-point hike.</strong>",
           "html": "<p><strong>Next Fed meeting: 8–9 December 2026. On 28 October the FOMC held the target range at 3.75–4.00% by 10–2, with Lisa Cook and Beth Hammack voting for a quarter-point hike.</strong> The statement says &quot;Inflation remains elevated.&quot; The September minutes said most officials expected &quot;another increase in the target range for the federal funds rate&quot; to &quot;likely be appropriate by year end&quot;, so December is the meeting the subs are watching.</p>",
-          "text": "Next Fed meeting: 8–9 December 2026. On 28 October the FOMC held the target range at 3.75–4.00% by 10–2, with Lisa Cook and Beth Hammack voting for a quarter-point hike. The statement says \"Inflation remains elevated.\" The September minutes said most officials expected \"another increase in the target range for the federal funds rate\" to \"likely be appropriate by year end\", so December is the meeting the subs are watching. Verified against the 28 October statement , the Fed's calendar and the September minutes · 2026-10-30",
+          "text": "Next Fed meeting: 8–9 December 2026. On 28 October the FOMC held the target range at 3.75–4.00% by 10–2, with Lisa Cook and Beth Hammack voting for a quarter-point hike. The statement says \"Inflation remains elevated.\" The September minutes said most officials expected \"another increase in the target range for the federal funds rate\" to \"likely be appropriate by year end\", so December is the meeting the subs are watching. Verified against the 28 October statement , the Fed's calendar and the September minutes · 2026-10-30 · 2026-12-06: a quarter-point hike is priced at about 95% per CME FedWatch in pasted CNBC text, and 99.6% per an r/investing poster; an r/stocks poster says all 93 economists in a Reuters poll expect it. The subs now treat the dot plot as the signal. Reported as pasted",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 28 October statement</a>, <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Fed's calendar</a> and <a href=\"https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the September minutes</a> · 2026-10-30</p>",
-          "updated": "2026-10-30",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 28 October statement</a>, <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Fed's calendar</a> and <a href=\"https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the September minutes</a> · 2026-10-30 · 2026-12-06: a quarter-point hike is priced at about 95% per CME FedWatch in pasted CNBC text, and 99.6% per an r/investing poster; an r/stocks poster says all 93 economists in a Reuters poll expect it. The subs now treat the dot plot as the signal. Reported as pasted</p>",
+          "updated": "2026-12-06",
           "sources": [
             "Federal Reserve"
           ],
           "due": "2026-12-09",
           "due_label": "decision day"
+        },
+        {
+          "headline": "<strong>October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%.</strong>",
+          "html": "<p><strong>October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%.</strong> BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. November jobs, released 4 December: payrolls −6,000 against +86,000 expected, unemployment 4.0%, September revised to +3,000 and October to +144,000. Next: November CPI on 10 December, November PPI on 15 December.</p>",
+          "text": "October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%. BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. November jobs, released 4 December: payrolls −6,000 against +86,000 expected, unemployment 4.0%, September revised to +3,000 and October to +144,000. Next: November CPI on 10 December, November PPI on 15 December. Verified against the BLS releases of 10 November (CPI) and 13 November (PPI) , and the dates against the BLS schedule · 2026-11-15 · 2026-12-03: the 4 December 8:30 a.m. ET jobs release reconfirmed via search of the BLS December schedule · 2026-12-06: November jobs Verified against the BLS release as quoted in search results",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against the BLS releases of <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\" target=\"_blank\" rel=\"noopener noreferrer\">10 November (CPI)</a> and <a href=\"https://www.bls.gov/news.release/ppi.nr0.htm\" target=\"_blank\" rel=\"noopener noreferrer\">13 November (PPI)</a>, and the dates against the <a href=\"https://www.bls.gov/schedule/news_release/\" target=\"_blank\" rel=\"noopener noreferrer\">BLS schedule</a> · 2026-11-15 · 2026-12-03: the 4 December 8:30 a.m. ET jobs release reconfirmed via search of the <a href=\"https://www.bls.gov/schedule/2026/12_sched.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS December schedule</a> · 2026-12-06: November jobs <strong>Verified</strong> against the <a href=\"https://www.bls.gov/news.Release/empsit.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS release</a> as quoted in search results</p>",
+          "updated": "2026-12-06",
+          "sources": [
+            "bls.gov"
+          ],
+          "due": "2026-12-10",
+          "due_label": "November CPI"
         },
         {
           "headline": "<strong>The Bank of Japan's policy meeting ends on 18 December, with markets pricing about a 95% chance of a hike, as pasted from The Japan Times on 3 December.</strong>",
@@ -5267,6 +5536,26 @@
           "due_label": "reported sale completion window"
         },
         {
+          "headline": "<strong>Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&amp;P has put the 'AA' rating on downgrade watch.</strong>",
+          "html": "<p><strong>Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&amp;P has put the 'AA' rating on downgrade watch.</strong> CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November. On 4 December Nvidia filed a late-filing notice for its Q3 10-Q, disclosed material weaknesses in internal control over financial reporting, and said reliance on PwC's prior controls opinion should stop; it intends to file within the five-day extension. Commerce Secretary Lutnick is due before Senate Banking on 17 December, with a subpoena voted if he does not appear, per a CBS report as pasted.</p>",
+          "text": "Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&P has put the 'AA' rating on downgrade watch. CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November. On 4 December Nvidia filed a late-filing notice for its Q3 10-Q, disclosed material weaknesses in internal control over financial reporting, and said reliance on PwC's prior controls opinion should stop; it intends to file within the five-day extension. Commerce Secretary Lutnick is due before Senate Banking on 17 December, with a subpoena voted if he does not appear, per a CBS report as pasted. Verified for the resignation and interim arrangement against Nvidia's release · the WSJ account is Reported via Entrepreneur · the briefing request is Reported by Let's Data Science ; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the 8-K of 23 November ; the S&P watch (\"could downgrade within the next 90 days\", one notch) is Unconfirmed , as only a Reddit paste says it · 2026-12-03: in closed-door House interviews on 1–2 December Huang acknowledged for the first time that Nvidia chips were smuggled to China; Rep. Mast called it \"willful blindness\" and said General Counsel Tim Teter's testimony \"absolutely\" contradicted Huang's. Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Huang testifies publicly to the Senate Banking Committee on 3 December. Reported from CNBC and NBC News · 2026-12-06: the late 10-Q and material weaknesses are Reported, consistent across Axios and AP via AJC ; the NT 10-Q was not read on EDGAR; the 9 December deadline is from one outlet",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> for the resignation and interim arrangement against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia's release</a> · the WSJ account is Reported via <a href=\"https://www.entrepreneur.com/business-news/months-before-his-fall-jensen-huang-called-his-cfo-a-deer-in-the-headlights\" target=\"_blank\" rel=\"noopener noreferrer\">Entrepreneur</a> · the briefing request is Reported by <a href=\"https://letsdatascience.com/news/house-chairs-ask-nvidia-ceo-jensen-huang-for-closed-door-bri-d3ca0fdc\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a>; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm\" target=\"_blank\" rel=\"noopener noreferrer\">8-K of 23 November</a>; the S&amp;P watch (&quot;could downgrade within the next 90 days&quot;, one notch) is <strong>Unconfirmed</strong>, as only a Reddit paste says it · 2026-12-03: in closed-door House interviews on 1–2 December Huang acknowledged for the first time that Nvidia chips were smuggled to China; Rep. Mast called it &quot;willful blindness&quot; and said General Counsel Tim Teter's testimony &quot;absolutely&quot; contradicted Huang's. Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Huang testifies publicly to the Senate Banking Committee on 3 December. Reported from <a href=\"https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374\" target=\"_blank\" rel=\"noopener noreferrer\">NBC News</a> · 2026-12-06: the late 10-Q and material weaknesses are Reported, consistent across <a href=\"https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q\" target=\"_blank\" rel=\"noopener noreferrer\">Axios</a> and <a href=\"https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/\" target=\"_blank\" rel=\"noopener noreferrer\">AP via AJC</a>; the NT 10-Q was not read on EDGAR; the 9 December deadline is from one outlet</p>",
+          "updated": "2026-12-06",
+          "sources": [
+            "nvidianews.nvidia.com",
+            "entrepreneur.com",
+            "letsdatascience.com",
+            "SEC filing",
+            "CNBC",
+            "nbcnews.com",
+            "axios.com",
+            "ajc.com"
+          ],
+          "due": "2026-12-09",
+          "due_label": "extended 10-Q deadline, per one outlet"
+        },
+        {
           "headline": "<strong>SpaceX insider-share lockups expire in stages after the 12 June IPO.</strong>",
           "html": "<p><strong>SpaceX insider-share lockups expire in stages after the 12 June IPO.</strong> The standard 180-day lockup ends on 9 December, per secondary coverage of the schedule.</p>",
           "text": "SpaceX insider-share lockups expire in stages after the 12 June IPO. The standard 180-day lockup ends on 9 December, per secondary coverage of the schedule. Reported · not checked against the prospectus · 2026-10-09",
@@ -5276,6 +5565,20 @@
           "sources": [],
           "due": "2026-12-09",
           "due_label": "180-day lockup"
+        },
+        {
+          "headline": "<strong>Anthropic joins the Nasdaq-100, and Cheniere Energy and Roivant Sciences join the S&amp;P 500, all before the open on 21 December.</strong>",
+          "html": "<p><strong>Anthropic joins the Nasdaq-100, and Cheniere Energy and Roivant Sciences join the S&amp;P 500, all before the open on 21 December.</strong> Anthropic enters under Nasdaq's fast-entry rule; JPMorgan is reported to expect about $12.7 billion of index buying, which an r/stocks reply says passive funds will mostly do at the 18 December close. Nasdaq announces the rest of its annual reconstitution after the close on 11 December. In the S&amp;P 500, Alexandria Real Estate Equities and Mosaic leave.</p>",
+          "text": "Anthropic joins the Nasdaq-100, and Cheniere Energy and Roivant Sciences join the S&P 500, all before the open on 21 December. Anthropic enters under Nasdaq's fast-entry rule; JPMorgan is reported to expect about $12.7 billion of index buying, which an r/stocks reply says passive funds will mostly do at the 18 December close. Nasdaq announces the rest of its annual reconstitution after the close on 11 December. In the S&P 500, Alexandria Real Estate Equities and Mosaic leave. Verified against coverage of Nasdaq's announcement and S&P's release of 4 December as quoted in search results · the JPMorgan estimate is Reported · 2026-12-06",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against coverage of <a href=\"https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review\" target=\"_blank\" rel=\"noopener noreferrer\">Nasdaq's announcement</a> and <a href=\"https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600\" target=\"_blank\" rel=\"noopener noreferrer\">S&amp;P's release of 4 December</a> as quoted in search results · the JPMorgan estimate is Reported · 2026-12-06</p>",
+          "updated": "2026-12-06",
+          "sources": [
+            "news.bgov.com",
+            "press.spglobal.com"
+          ],
+          "due": "2026-12-21",
+          "due_label": "effective before the open"
         },
         {
           "headline": "<strong>SpaceX's Q3, reported 20 October, was its first profitable quarter since the June listing, and management put compute deployment at more than 2 GW by the end of 2026 and 5–10 GW by the end of 2027.</strong>",
@@ -5347,19 +5650,14 @@
           "due_label": "earliest expected closing, \"end of 2027\""
         },
         {
-          "headline": "<strong>Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&amp;P has put the 'AA' rating on downgrade watch.</strong>",
-          "html": "<p><strong>Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&amp;P has put the 'AA' rating on downgrade watch.</strong> CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November.</p>",
-          "text": "Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&P has put the 'AA' rating on downgrade watch. CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November. Verified for the resignation and interim arrangement against Nvidia's release · the WSJ account is Reported via Entrepreneur · the briefing request is Reported by Let's Data Science ; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the 8-K of 23 November ; the S&P watch (\"could downgrade within the next 90 days\", one notch) is Unconfirmed , as only a Reddit paste says it · 2026-12-03: in closed-door House interviews on 1–2 December Huang acknowledged for the first time that Nvidia chips were smuggled to China; Rep. Mast called it \"willful blindness\" and said General Counsel Tim Teter's testimony \"absolutely\" contradicted Huang's. Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Huang testifies publicly to the Senate Banking Committee on 3 December. Reported from CNBC and NBC News",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> for the resignation and interim arrangement against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia's release</a> · the WSJ account is Reported via <a href=\"https://www.entrepreneur.com/business-news/months-before-his-fall-jensen-huang-called-his-cfo-a-deer-in-the-headlights\" target=\"_blank\" rel=\"noopener noreferrer\">Entrepreneur</a> · the briefing request is Reported by <a href=\"https://letsdatascience.com/news/house-chairs-ask-nvidia-ceo-jensen-huang-for-closed-door-bri-d3ca0fdc\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a>; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm\" target=\"_blank\" rel=\"noopener noreferrer\">8-K of 23 November</a>; the S&amp;P watch (&quot;could downgrade within the next 90 days&quot;, one notch) is <strong>Unconfirmed</strong>, as only a Reddit paste says it · 2026-12-03: in closed-door House interviews on 1–2 December Huang acknowledged for the first time that Nvidia chips were smuggled to China; Rep. Mast called it &quot;willful blindness&quot; and said General Counsel Tim Teter's testimony &quot;absolutely&quot; contradicted Huang's. Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Huang testifies publicly to the Senate Banking Committee on 3 December. Reported from <a href=\"https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374\" target=\"_blank\" rel=\"noopener noreferrer\">NBC News</a></p>",
-          "updated": "2026-12-03",
+          "headline": "<strong>Samsung is reported to be in advanced talks to buy Modexus Solutions (formerly Modine, ticker MOD) for about $15 billion in cash, with an announcement possible as early as the week of 7 December.</strong>",
+          "html": "<p><strong>Samsung is reported to be in advanced talks to buy Modexus Solutions (formerly Modine, ticker MOD) for about $15 billion in cash, with an announcement possible as early as the week of 7 December.</strong> Bloomberg first reported talks on 13 November and the price on 4 December, against a market value of about $7.6 billion. It would be the largest overseas acquisition by a South Korean company.</p>",
+          "text": "Samsung is reported to be in advanced talks to buy Modexus Solutions (formerly Modine, ticker MOD) for about $15 billion in cash, with an announcement possible as early as the week of 7 December. Bloomberg first reported talks on 13 November and the price on 4 December, against a market value of about $7.6 billion. It would be the largest overseas acquisition by a South Korean company. Reported from coverage of the Bloomberg report · neither company has confirmed · 2026-12-06",
+          "status": "reported",
+          "status_html": "<p>Reported from coverage of <a href=\"https://www.newsquawk.com/headlines/samsung-005930-ks-is-reportedly-nearing-a-usd-15bln-modexus-deal-in-data-centre-push\" target=\"_blank\" rel=\"noopener noreferrer\">the Bloomberg report</a> · neither company has confirmed · 2026-12-06</p>",
+          "updated": "2026-12-06",
           "sources": [
-            "nvidianews.nvidia.com",
-            "entrepreneur.com",
-            "letsdatascience.com",
-            "SEC filing",
-            "CNBC",
-            "nbcnews.com"
+            "newsquawk.com"
           ],
           "due": null,
           "due_label": null
