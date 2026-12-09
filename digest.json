@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-09",
   "meta": {
     "feed": "stocks",
     "title": "Stocks & Investing Digest",
@@ -21,6 +21,309 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-09",
+      "title": "Stocks & investing digest",
+      "intro_html": "<p>Nvidia still dominates r/stocks, now through a CBS report on a 2020 Chinese merger condition, a new Megaspeed indictment and the Attorney General's &quot;no evidence&quot; remark. The hard news since the last entry is that Tesla and SpaceX ended their merger talks. Both subs are waiting on a crowded 24 hours: the Fed decision and Nvidia's extended 10-Q deadline today, then Huang's classified House hearing and November CPI tomorrow. The Fed had not announced its decision when this ran.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Tesla and SpaceX have ended their merger talks after their special committees could not agree on terms, including valuation.</strong>",
+              "html": "<p><strong>Tesla and SpaceX have ended their merger talks after their special committees could not agree on terms, including valuation.</strong> Tesla said so in an 8-K filed on Monday 7 December, and both committees have been dissolved.</p>\n<ul>\n<li><strong>Why it matters:</strong> It ends what posters call the largest merger on record before any terms were set. It drew the run's biggest non-Nvidia threads on both subs: <a href=\"https://www.reddit.com/r/stocks/comments/1yf2bgm/tesla_and_spacex_call_off_merger/\" target=\"_blank\" rel=\"noopener noreferrer\">r/stocks</a> (556 points) and <a href=\"https://www.reddit.com/r/investing/comments/1yfgddq/tesla_and_spacex_called_off_the_merger_over/\" target=\"_blank\" rel=\"noopener noreferrer\">r/investing</a> (364 points). The r/investing poster makes the governance point: Musk holds about 80% of SpaceX votes but about a fifth of Tesla's, so Tesla's committee was negotiating against the company Musk controls and could say no. The top reply there (351 points) says Tesla's committee &quot;did not want to give up control of the resulting merged company to Musk&quot;. Another (93 points) notes that the side that was going to be bought fell the most. A few replies expect talks to come back once Tesla is cheaper; that is speculation.</li>\n<li><strong>What to watch:</strong> any later filing from either company. Neither has said the door is closed for good, and the October committees were formed at shareholders' request.</li>\n<li><strong>Numbers:</strong> As posted on r/investing: Tesla closed −10.36% at $368.12 and SpaceX −2.89% at $128.20 on Monday, after Tesla fell about 3% on Friday. As pasted from Yahoo Finance during the session, Tesla was down about 8% and SpaceX up about 4%. CNBC's sources put the premium discussed for Tesla at 10–30%, as posted. Tesla at about $1.45 trillion, as posted.</li>\n<li><strong>Caveats:</strong> I read the 8-K's wording only through a search result. The closing prices and the CNBC premium range were not checked.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Tesla's 8-K of 7 December</a>.</li>\n</ul>",
+              "text": "Tesla and SpaceX have ended their merger talks after their special committees could not agree on terms, including valuation. Tesla said so in an 8-K filed on Monday 7 December, and both committees have been dissolved. Why it matters: It ends what posters call the largest merger on record before any terms were set. It drew the run's biggest non-Nvidia threads on both subs: r/stocks (556 points) and r/investing (364 points). The r/investing poster makes the governance point: Musk holds about 80% of SpaceX votes but about a fifth of Tesla's, so Tesla's committee was negotiating against the company Musk controls and could say no. The top reply there (351 points) says Tesla's committee \"did not want to give up control of the resulting merged company to Musk\". Another (93 points) notes that the side that was going to be bought fell the most. A few replies expect talks to come back once Tesla is cheaper; that is speculation. What to watch: any later filing from either company. Neither has said the door is closed for good, and the October committees were formed at shareholders' request. Numbers: As posted on r/investing: Tesla closed −10.36% at $368.12 and SpaceX −2.89% at $128.20 on Monday, after Tesla fell about 3% on Friday. As pasted from Yahoo Finance during the session, Tesla was down about 8% and SpaceX up about 4%. CNBC's sources put the premium discussed for Tesla at 10–30%, as posted. Tesla at about $1.45 trillion, as posted. Caveats: I read the 8-K's wording only through a search result. The closing prices and the CNBC premium range were not checked. Read next: Tesla's 8-K of 7 December . Verified that talks ended and the committees were dissolved, against Tesla's 8-K as quoted in a search result · share moves are as posted",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> that talks ended and the committees were dissolved, against Tesla's 8-K as quoted in a search result · share moves are as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "r/investing",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The top r/stocks thread calls Nvidia's 2020 Mellanox approval terms a &quot;secret agreement&quot;, but the deal was a condition of Chinese merger clearance.</strong>",
+              "html": "<p><strong>The top r/stocks thread calls Nvidia's 2020 Mellanox approval terms a &quot;secret agreement&quot;, but the deal was a condition of Chinese merger clearance.</strong> CBS reported on 7 December that China's market regulator attached seven conditions to Nvidia's $6.9 billion Mellanox purchase, two of them kept confidential. One reportedly included a promise &quot;not to onshore critical technology to the United States&quot; from Mellanox.</p>\n<ul>\n<li><strong>Why it matters:</strong> The <a href=\"https://www.reddit.com/r/stocks/comments/1yf9mn7/nvidia_made_a_secret_agreement_in_2020_with_the/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a> (2,890 points) is the run's largest. Its title takes CBS's framing, that the deal &quot;helped state-controlled companies circumvent U.S. export controls&quot;. The top reply (502 points) asks why &quot;secret agreement&quot; is in quotation marks. The best answer (308 points) is that Nvidia promised not to onshore an Israeli networking company's technology as a condition of Chinese approval, and that &quot;secret&quot; means Beijing did not publish that part. Another reply says the deal predates export controls on Nvidia chips. The strongest objection (17 points) is that Nvidia agreed to China's limits on US access while lobbying against US limits on China, and did not tell Washington for six years.</li>\n<li><strong>What to watch:</strong> Nvidia's extended 10-Q deadline today; Huang's closed House Intelligence Committee session tomorrow, 10 December. Rep. Moolenaar, who chairs the House China committee, used the &quot;secret agreement&quot; label after Nvidia general counsel Tim Teter acknowledged the agreement in closed-door questioning.</li>\n<li><strong>Numbers:</strong> None were discussed beyond the $6.9 billion deal price and the seven conditions, both as reported.</li>\n<li><strong>Caveats:</strong> I read CBS's report only through coverage of it. Per that coverage, Huang calls it &quot;a non-public agreement&quot; made to keep Mellanox's engineers in Israel. The claim that Chinese state firms used Mellanox-linked hardware to get around export limits rests on CBS's reading of Chinese filings, and no regulator or court has tested it. Lawmakers have not said which technologies the clause covers or whether it still applies.</li>\n<li><strong>Read next:</strong> <a href=\"https://cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang\" target=\"_blank\" rel=\"noopener noreferrer\">CBS News</a>.</li>\n</ul>",
+              "text": "The top r/stocks thread calls Nvidia's 2020 Mellanox approval terms a \"secret agreement\", but the deal was a condition of Chinese merger clearance. CBS reported on 7 December that China's market regulator attached seven conditions to Nvidia's $6.9 billion Mellanox purchase, two of them kept confidential. One reportedly included a promise \"not to onshore critical technology to the United States\" from Mellanox. Why it matters: The thread (2,890 points) is the run's largest. Its title takes CBS's framing, that the deal \"helped state-controlled companies circumvent U.S. export controls\". The top reply (502 points) asks why \"secret agreement\" is in quotation marks. The best answer (308 points) is that Nvidia promised not to onshore an Israeli networking company's technology as a condition of Chinese approval, and that \"secret\" means Beijing did not publish that part. Another reply says the deal predates export controls on Nvidia chips. The strongest objection (17 points) is that Nvidia agreed to China's limits on US access while lobbying against US limits on China, and did not tell Washington for six years. What to watch: Nvidia's extended 10-Q deadline today; Huang's closed House Intelligence Committee session tomorrow, 10 December. Rep. Moolenaar, who chairs the House China committee, used the \"secret agreement\" label after Nvidia general counsel Tim Teter acknowledged the agreement in closed-door questioning. Numbers: None were discussed beyond the $6.9 billion deal price and the seven conditions, both as reported. Caveats: I read CBS's report only through coverage of it. Per that coverage, Huang calls it \"a non-public agreement\" made to keep Mellanox's engineers in Israel. The claim that Chinese state firms used Mellanox-linked hardware to get around export limits rests on CBS's reading of Chinese filings, and no regulator or court has tested it. Lawmakers have not said which technologies the clause covers or whether it still applies. Read next: CBS News . Reported , consistent across Benzinga , Android Headlines and Let's Data Science coverage of CBS · Teter's testimony is known only through a congressional readout",
+              "status": "reported",
+              "status_html": "<p><strong>Reported</strong>, consistent across <a href=\"https://www.benzinga.com/node/63932685\" target=\"_blank\" rel=\"noopener noreferrer\">Benzinga</a>, <a href=\"https://www.androidheadlines.com/2026/12/nvidia-secret-2020-deal-china-mellanox-tech.html\" target=\"_blank\" rel=\"noopener noreferrer\">Android Headlines</a> and <a href=\"https://letsdatascience.com/news/nvidias-2020-beijing-mellanox-pact-detailed-in-cbs-news-inve-9c836985\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a> coverage of CBS · Teter's testimony is known only through a congressional readout</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "cbsnews.com",
+                "benzinga.com",
+                "androidheadlines.com",
+                "letsdatascience.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Markets and macro",
+          "category": "macro",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The Fed decides today, and r/stocks treats the tone, not the hike, as the event.</strong>",
+              "html": "<p><strong>The Fed decides today, and r/stocks treats the tone, not the hike, as the event.</strong> A poster says a 25bp hike is about 95% priced. They list softer data: payrolls −6,000, one-year inflation expectations falling (UMich 3.5%, NY Fed 3.49%), Atlanta Fed GDPNow cut to 1.6% from 3.1%, and a strong 10-year auction with yields under 5%. The top reply (61 points) argues the press conference is only the first of several events in 24 hours, with Nvidia's filing, Broadcom's results after the close and CPI on Thursday morning. That reply would not be surprised by a 3–5% move in QQQ on Thursday. A reply about Micron's buyback (said to be up to $35 billion) is corrected by another: buybacks are spread over time and move prices less than people think. <a href=\"https://www.reddit.com/r/stocks/comments/1ygiuj4/fed_tomorrow_hike_is_priced_in_tone_isnt_whats_on/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "The Fed decides today, and r/stocks treats the tone, not the hike, as the event. A poster says a 25bp hike is about 95% priced. They list softer data: payrolls −6,000, one-year inflation expectations falling (UMich 3.5%, NY Fed 3.49%), Atlanta Fed GDPNow cut to 1.6% from 3.1%, and a strong 10-year auction with yields under 5%. The top reply (61 points) argues the press conference is only the first of several events in 24 hours, with Nvidia's filing, Broadcom's results after the close and CPI on Thursday morning. That reply would not be surprised by a 3–5% move in QQQ on Thursday. A reply about Micron's buyback (said to be up to $35 billion) is corrected by another: buybacks are spread over time and move prices less than people think. thread Single source · no FOMC statement had been published at run time; the 95% figure, the expectations readings and GDPNow are as posted",
+              "status": "single-source",
+              "status_html": "<p>Single source · no FOMC statement had been published at run time; the 95% figure, the expectations readings and GDPNow are as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A poster counted Fed hikes made with the S&amp;P 500 at least 7% below its high: 13 of 52 since 1994, in four stretches.</strong>",
+              "html": "<p><strong>A poster counted Fed hikes made with the S&amp;P 500 at least 7% below its high: 13 of 52 since 1994, in four stretches.</strong> As posted, the S&amp;P closed Monday 7.6% below its October record. A year after the first hike of each stretch, the poster says, the S&amp;P was up 14%, 16% and 25%, but down 9% in 2022, and 9 of the 13 hikes are from 2022–23. The most useful reply says a sample of two is &quot;basically a coin flip with a story attached&quot;, and the tell is whether this is the last hike or the first of several. Another suggests watching the long end: the 10-year slipping from 5.08% to about 4.99% over the week reads like growth worry, and a hot CPI pushing it back above 5% would look more like 2022. A third corrects a commenter who called 2022 a single hike; the Fed raised seven times that year. <a href=\"https://www.reddit.com/r/stocks/comments/1yfymro/fed_hikes_into_a_falling_sp_25_a_year_later_in/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "A poster counted Fed hikes made with the S&P 500 at least 7% below its high: 13 of 52 since 1994, in four stretches. As posted, the S&P closed Monday 7.6% below its October record. A year after the first hike of each stretch, the poster says, the S&P was up 14%, 16% and 25%, but down 9% in 2022, and 9 of the 13 hikes are from 2022–23. The most useful reply says a sample of two is \"basically a coin flip with a story attached\", and the tell is whether this is the last hike or the first of several. Another suggests watching the long end: the 10-year slipping from 5.08% to about 4.99% over the week reads like growth worry, and a hot CPI pushing it back above 5% would look more like 2022. A third corrects a commenter who called 2022 a single hike; the Fed raised seven times that year. thread Single source · the hike count and returns are the poster's, not checked · the 10-year figures are a commenter's; a search found 5.01% on 4 December in one snapshot , and Treasury's own page was not reached",
+              "status": "single-source",
+              "status_html": "<p>Single source · the hike count and returns are the poster's, not checked · the 10-year figures are a commenter's; a search found 5.01% on 4 December in <a href=\"https://www.advisorperspectives.com/dshort/updates/Treasury-Yield-Snapshot.php\" target=\"_blank\" rel=\"noopener noreferrer\">one snapshot</a>, and Treasury's own page was not reached</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "advisorperspectives.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>r/investing's reading of the November jobs report moved from the headline to the labour force: 178,000 people left it, as posted, which flatters the 4.0% unemployment rate.</strong>",
+              "html": "<p><strong>r/investing's reading of the November jobs report moved from the headline to the labour force: 178,000 people left it, as posted, which flatters the 4.0% unemployment rate.</strong> The top reply (157 points) gives a similar figure and asks why year-on-year wage growth is falling if the labour market is tight. The poster answers that wages are still rising, just more slowly. A claim that the numbers are &quot;completely fabricated&quot; got corrected with 69 points. The correction says the reports are compiled by thousands of staff from transparent data, and the acting commissioner, William Wiatrowski, was made deputy commissioner in 2015. A reply lists U-1 to U-6 as alternatives to the headline U-3 rate. <a href=\"https://www.reddit.com/r/investing/comments/1yfy07h/that_4_unemployment_rate_looks_shaky_once_you/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "r/investing's reading of the November jobs report moved from the headline to the labour force: 178,000 people left it, as posted, which flatters the 4.0% unemployment rate. The top reply (157 points) gives a similar figure and asks why year-on-year wage growth is falling if the labour market is tight. The poster answers that wages are still rising, just more slowly. A claim that the numbers are \"completely fabricated\" got corrected with 69 points. The correction says the reports are compiled by thousands of staff from transparent data, and the acting commissioner, William Wiatrowski, was made deputy commissioner in 2015. A reply lists U-1 to U-6 as alternatives to the headline U-3 rate. thread Reported · the headline payrolls, rate and revisions were verified in the 6 December entry · the 178,000 labour-force figure and the BLS staffing details were not checked",
+              "status": "reported",
+              "status_html": "<p>Reported · the headline payrolls, rate and revisions were verified in the 6 December entry · the 178,000 labour-force figure and the BLS staffing details were not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The 23-hour weekday session started on Sunday night, and Bloomberg says Nvidia led overnight trading by value as it fell as much as 3.7%.</strong>",
+              "html": "<p><strong>The 23-hour weekday session started on Sunday night, and Bloomberg says Nvidia led overnight trading by value as it fell as much as 3.7%.</strong> As pasted on r/investing, more than $460 million of Nvidia shares traded, with Micron, Sandisk and Anthropic also active. Japan's SBI Securities delayed its own start to mid-December. Per SEC data cited, overnight trading averaged $7.4 billion a day in August, under 1% of US equity value. In the same paste, Anthropic and OpenAI said on Saturday that they will speed their move to post-quantum cryptography by the end of the first half of 2027. On r/stocks, the top reply (257 points) says extended hours already existed, with tighter overnight price limits and no options. Another (38 points) says nothing changes until the large market makers quote overnight, which none has announced. An advisor in the thread says it will add stress to their job. <a href=\"https://www.reddit.com/r/investing/comments/1yetyg0/wall_streets_new_23hour_trading_day_gets_underway/\" target=\"_blank\" rel=\"noopener noreferrer\">r/investing paste</a> · <a href=\"https://www.reddit.com/r/stocks/comments/1yfco92/what_will_be_long_term_consequences_of_stock/\" target=\"_blank\" rel=\"noopener noreferrer\">r/stocks discussion</a> · <a href=\"https://www.reddit.com/r/investing/comments/1yepclz/why_is_everyone_freaking_out_about_23_hour/\" target=\"_blank\" rel=\"noopener noreferrer\">r/investing: &quot;Why is everyone freaking out&quot;</a></p>",
+              "text": "The 23-hour weekday session started on Sunday night, and Bloomberg says Nvidia led overnight trading by value as it fell as much as 3.7%. As pasted on r/investing, more than $460 million of Nvidia shares traded, with Micron, Sandisk and Anthropic also active. Japan's SBI Securities delayed its own start to mid-December. Per SEC data cited, overnight trading averaged $7.4 billion a day in August, under 1% of US equity value. In the same paste, Anthropic and OpenAI said on Saturday that they will speed their move to post-quantum cryptography by the end of the first half of 2027. On r/stocks, the top reply (257 points) says extended hours already existed, with tighter overnight price limits and no options. Another (38 points) says nothing changes until the large market makers quote overnight, which none has announced. An advisor in the thread says it will add stress to their job. r/investing paste · r/stocks discussion · r/investing: \"Why is everyone freaking out\" Reported as pasted from Bloomberg , paywalled · the market-maker claim is a commenter's",
+              "status": "reported",
+              "status_html": "<p>Reported as pasted from <a href=\"https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a>, paywalled · the market-maker claim is a commenter's</p>",
+              "updated": "2026-12-06",
+              "sources": [
+                "r/investing",
+                "r/stocks",
+                "Bloomberg"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Company news and deals",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The Justice Department unsealed a superseding indictment that names Megaspeed for the first time and charges a Chinese executive alongside two former Super Micro employees.</strong>",
+              "html": "<p><strong>The Justice Department unsealed a superseding indictment that names Megaspeed for the first time and charges a Chinese executive alongside two former Super Micro employees.</strong> An r/stocks <a href=\"https://www.reddit.com/r/stocks/comments/1yg9jrg/nvidia_facts_part_2_separating_todays_12826/\" target=\"_blank\" rel=\"noopener noreferrer\">timeline post</a> separates this case, about Hopper and Blackwell servers from 2024 to October 2025, from the later flow of Blackwells to Megaspeed's Malaysian unit Speedmatrix. It says Nvidia appears to be a witness, not a defendant. A reply objects that it is too early to say the two are unrelated, since Nvidia sells chips and other companies build the servers. The poster cites &quot;Gemini's sources&quot; for one point, which is an AI model's summary, not a source. Per coverage, the new defendant is Shuwei &quot;Sam&quot; Shao, a fugitive. The existing defendants are Super Micro co-founder Yih-Shyan &quot;Wally&quot; Liaw, due for trial in May, and Ruei-Tsang &quot;Steven&quot; Chang. An unnamed &quot;Owner-1&quot; matches Alice Huang's description. Super Micro itself is not charged.</p>",
+              "text": "The Justice Department unsealed a superseding indictment that names Megaspeed for the first time and charges a Chinese executive alongside two former Super Micro employees. An r/stocks timeline post separates this case, about Hopper and Blackwell servers from 2024 to October 2025, from the later flow of Blackwells to Megaspeed's Malaysian unit Speedmatrix. It says Nvidia appears to be a witness, not a defendant. A reply objects that it is too early to say the two are unrelated, since Nvidia sells chips and other companies build the servers. The poster cites \"Gemini's sources\" for one point, which is an AI model's summary, not a source. Per coverage, the new defendant is Shuwei \"Sam\" Shao, a fugitive. The existing defendants are Super Micro co-founder Yih-Shyan \"Wally\" Liaw, due for trial in May, and Ruei-Tsang \"Steven\" Chang. An unnamed \"Owner-1\" matches Alice Huang's description. Super Micro itself is not charged. Reported, consistent across Courthouse News , The Hill and CBS News · the indictment itself was not read · the timeline post's export-law reading is the poster's",
+              "status": "reported",
+              "status_html": "<p>Reported, consistent across <a href=\"https://www.courthousenews.com/doj-names-megaspeed-in-new-nvidia-chip-smuggling-indictment/\" target=\"_blank\" rel=\"noopener noreferrer\">Courthouse News</a>, <a href=\"https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/\" target=\"_blank\" rel=\"noopener noreferrer\">The Hill</a> and <a href=\"https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/\" target=\"_blank\" rel=\"noopener noreferrer\">CBS News</a> · the indictment itself was not read · the timeline post's export-law reading is the poster's</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "courthousenews.com",
+                "thehill.com",
+                "cbsnews.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Attorney General Todd Blanche said on ABC on Sunday that the Justice Department has no evidence Nvidia or Huang committed a crime.</strong>",
+              "html": "<p><strong>Attorney General Todd Blanche said on ABC on Sunday that the Justice Department has no evidence Nvidia or Huang committed a crime.</strong> As posted, he answered &quot;absolutely not. We don't,&quot; said there are &quot;multiple investigations going&quot; into export compliance, and called Nvidia a cooperative partner. The <a href=\"https://www.reddit.com/r/stocks/comments/1yedcdl/breaking_attorney_general_blanche_says_doj_has_no/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a> (1,267 points) is almost entirely distrust of the DOJ, not market discussion; the top reply has 709 points. A 54-point reply argues export controls were always unenforceable against resale and cloud rental. A separate r/stocks question about why Congress expects Nvidia to stop smuggling drew 159 comments (<a href=\"https://www.reddit.com/r/stocks/comments/1yfvpdn/why_is_congress_acting_like_the_recent_chips/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a>), and r/investing's &quot;is anyone buying Nvidia at $130&quot; drew 563 (<a href=\"https://www.reddit.com/r/investing/comments/1yfb3jv/is_anyone_buying_nvidia_or_is_the_general/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a>); neither was read.</p>",
+              "text": "Attorney General Todd Blanche said on ABC on Sunday that the Justice Department has no evidence Nvidia or Huang committed a crime. As posted, he answered \"absolutely not. We don't,\" said there are \"multiple investigations going\" into export compliance, and called Nvidia a cooperative partner. The thread (1,267 points) is almost entirely distrust of the DOJ, not market discussion; the top reply has 709 points. A 54-point reply argues export controls were always unenforceable against resale and cloud rental. A separate r/stocks question about why Congress expects Nvidia to stop smuggling drew 159 comments ( thread ), and r/investing's \"is anyone buying Nvidia at $130\" drew 563 ( thread ); neither was read. Reported · coverage confirms the appearance and the no-evidence statement ( political.org , ABC7 ); the exact \"absolutely not\" wording comes from a partly garbled transcript excerpt · coverage notes Blanche said in November that an export-control investigation was \"ongoing\"",
+              "status": "reported",
+              "status_html": "<p>Reported · coverage confirms the appearance and the no-evidence statement (<a href=\"https://political.org/2026/12/07/todd-blanche-clashes-with-stephanopoulos-over-nvidia-ceo-jensen-huang-says-he-operates-on-evidence/\" target=\"_blank\" rel=\"noopener noreferrer\">political.org</a>, <a href=\"https://abc7news.com/20074087/\" target=\"_blank\" rel=\"noopener noreferrer\">ABC7</a>); the exact &quot;absolutely not&quot; wording comes from a partly garbled transcript excerpt · coverage notes Blanche said in November that an export-control investigation was &quot;ongoing&quot;</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "r/investing",
+                "political.org",
+                "abc7news.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The New York Times Company agreed on 7 December to buy Letterboxd for $330 million in cash, with closing expected in the first quarter of 2027.</strong>",
+              "html": "<p><strong>The New York Times Company agreed on 7 December to buy Letterboxd for $330 million in cash, with closing expected in the first quarter of 2027.</strong> Per coverage, Letterboxd has about 35 million members, stays standalone in Auckland, and is said to be profitable. Reports put the price at about 22 times projected 2026 earnings of $15 million. It is the Times' largest deal since The Athletic. Replies on r/stocks mostly fear a paywall. The most useful one sets the price against about $550 million of 2025 free cash flow and about $165 million of buybacks, and calls it a bit under $10 per monthly user. <a href=\"https://www.reddit.com/r/stocks/comments/1yf2s2d/new_york_times_co_to_buy_letterboxd_for_330/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "The New York Times Company agreed on 7 December to buy Letterboxd for $330 million in cash, with closing expected in the first quarter of 2027. Per coverage, Letterboxd has about 35 million members, stays standalone in Auckland, and is said to be profitable. Reports put the price at about 22 times projected 2026 earnings of $15 million. It is the Times' largest deal since The Athletic. Replies on r/stocks mostly fear a paywall. The most useful one sets the price against about $550 million of 2025 free cash flow and about $165 million of buybacks, and calls it a bit under $10 per monthly user. thread Verified for the price, cash terms and timing against TechCrunch and Axios coverage of the announcement · the free-cash-flow and buyback figures are a commenter's",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for the price, cash terms and timing against <a href=\"https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a> and <a href=\"https://www.axios.com/2026/12/07/new-york-times-nyt-acquires-letterboxd\" target=\"_blank\" rel=\"noopener noreferrer\">Axios</a> coverage of the announcement · the free-cash-flow and buyback figures are a commenter's</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks",
+                "TechCrunch",
+                "axios.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Citigroup's CFO expects fourth-quarter investment banking revenue to fall 10% year on year, and shares fell 2%, as pasted from Reuters.</strong>",
+              "html": "<p><strong>Citigroup's CFO expects fourth-quarter investment banking revenue to fall 10% year on year, and shares fell 2%, as pasted from Reuters.</strong> Gonzalo Luchetti said this at the Goldman Sachs Financial Services Conference, citing cautious deal sentiment and a comparison with last year's 49% jump. <a href=\"https://www.reddit.com/r/stocks/comments/1yg6oo8/citigroup_expects_10_drop_in_fourthquarter/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a> (5 comments, not read)</p>",
+              "text": "Citigroup's CFO expects fourth-quarter investment banking revenue to fall 10% year on year, and shares fell 2%, as pasted from Reuters. Gonzalo Luchetti said this at the Goldman Sachs Financial Services Conference, citing cautious deal sentiment and a comparison with last year's 49% jump. thread (5 comments, not read) Reported as pasted · not checked",
+              "status": "reported",
+              "status_html": "<p>Reported as pasted · not checked</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>AutoZone's Q1 EPS rose 20.8%, but one poster's reading of the 8-K says 167 of the 170bp gross-margin gain was a non-cash LIFO effect and free cash flow grew 2.4%.</strong>",
+              "html": "<p><strong>AutoZone's Q1 EPS rose 20.8%, but one poster's reading of the 8-K says 167 of the 170bp gross-margin gain was a non-cash LIFO effect and free cash flow grew 2.4%.</strong> The poster's other figures: underlying operating profit up about 4.1% excluding LIFO, $876.6 million of buybacks against $645.1 million of free cash flow, and debt up $204.3 million in 12 weeks. A reply suggests checking inventory and payable days against a year ago, because a store rollout depresses inventory turns on its own. <a href=\"https://www.reddit.com/r/investing/comments/1yfxipw/autozones_q1_eps_jumped_208_and_gross_margin_rose/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "AutoZone's Q1 EPS rose 20.8%, but one poster's reading of the 8-K says 167 of the 170bp gross-margin gain was a non-cash LIFO effect and free cash flow grew 2.4%. The poster's other figures: underlying operating profit up about 4.1% excluding LIFO, $876.6 million of buybacks against $645.1 million of free cash flow, and debt up $204.3 million in 12 weeks. A reply suggests checking inventory and payable days against a year ago, because a store rollout depresses inventory turns on its own. thread Single source · figures are the poster's reading of the 8-K , not checked · the thread has 10 points and three replies",
+              "status": "single-source",
+              "status_html": "<p>Single source · figures are the poster's reading of the <a href=\"https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/f8k_120726.htm\" target=\"_blank\" rel=\"noopener noreferrer\">8-K</a>, not checked · the thread has 10 points and three replies</p>",
+              "updated": null,
+              "sources": [
+                "r/investing",
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Practical questions",
+          "category": "practical",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Is selling one S&amp;P 500 ETF at a loss and buying another the same day a wash sale?</strong>",
+              "html": "<p><strong>Is selling one S&amp;P 500 ETF at a loss and buying another the same day a wash sale?</strong> Several replies agree the IRS has never defined &quot;substantially identical&quot;, so nobody knows. Replies split on how safe same-index swaps such as VOO to SPYM are; one notes 99.3% overlap. The common conservative answer is to swap into a fund that tracks a different index, such as VTI, and several link the <a href=\"https://www.bogleheads.org/wiki/Tax_loss_harvesting#Substitute_funds\" target=\"_blank\" rel=\"noopener noreferrer\">Bogleheads substitute-funds list</a>. The point most people miss: the window covers all your accounts for 30 days either side. An IRA auto-buy or dividend reinvestment of the sold fund can trigger it, and a loss disallowed by an IRA purchase is lost, not added to basis. Another reply says capital-gains distributions on cap-weighted index funds are usually small. <a href=\"https://www.reddit.com/r/investing/comments/1ygfqvk/is_selling_voo_and_buying_spym_a_wash_sale/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Is selling one S&P 500 ETF at a loss and buying another the same day a wash sale? Several replies agree the IRS has never defined \"substantially identical\", so nobody knows. Replies split on how safe same-index swaps such as VOO to SPYM are; one notes 99.3% overlap. The common conservative answer is to swap into a fund that tracks a different index, such as VTI, and several link the Bogleheads substitute-funds list . The point most people miss: the window covers all your accounts for 30 days either side. An IRA auto-buy or dividend reinvestment of the sold fund can trigger it, and a loss disallowed by an IRA purchase is lost, not added to basis. Another reply says capital-gains distributions on cap-weighted index funds are usually small. thread Reported · commenters' explanations, not checked against IRS guidance",
+              "status": "reported",
+              "status_html": "<p>Reported · commenters' explanations, not checked against IRS guidance</p>",
+              "updated": null,
+              "sources": [
+                "bogleheads.org",
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Does the wash-sale window count every purchase you ever made, or only recent ones?</strong>",
+              "html": "<p><strong>Does the wash-sale window count every purchase you ever made, or only recent ones?</strong> Replies to a separate question say only purchases in the 30 days before or after the loss sale count, so buys more than 30 days before fall outside it whatever &quot;substantially identical&quot; means. They split on whether an options-income ETF is identical to its underlying stock. One commenter warns that the answer turns on whether the fund actually holds the shares. <a href=\"https://www.reddit.com/r/investing/comments/1yf3eon/would_this_situation_trigger_wash_sale_rule/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "Does the wash-sale window count every purchase you ever made, or only recent ones? Replies to a separate question say only purchases in the 30 days before or after the loss sale count, so buys more than 30 days before fall outside it whatever \"substantially identical\" means. They split on whether an options-income ETF is identical to its underlying stock. One commenter warns that the answer turns on whether the fund actually holds the shares. thread Reported · commenters' explanations",
+              "status": "reported",
+              "status_html": "<p>Reported · commenters' explanations</p>",
+              "updated": null,
+              "sources": [
+                "r/investing"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Debates and theses",
+          "category": "debates",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>&quot;Oracle, not Nvidia, is the weak point in the AI trade.&quot;</strong>",
+              "html": "<p><strong>&quot;Oracle, not Nvidia, is the weak point in the AI trade.&quot;</strong> The poster's case: about $125 billion of debt, around $260 billion of data-centre leases for 15 years or more, almost half the backlog from OpenAI, and a WSJ report that OpenAI is running about 20% under its revenue target. The top reply (150 points) agrees the market already prices this, with the stock down more than 60% from its high, and says Nvidia's risk is different: CUDA losing its moat as hyperscalers use their own chips. Others call Oracle &quot;basically a Neo Cloud&quot; and put CoreWeave first in line. The strongest objection is that Oracle's builds are already approved, and if OpenAI cannot pay, someone else will rent the capacity. The poster says Oracle reports on 14 December. <a href=\"https://www.reddit.com/r/stocks/comments/1ygasgv/is_oracle_not_nvidia_the_real_weak_point_in_the/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a></p>",
+              "text": "\"Oracle, not Nvidia, is the weak point in the AI trade.\" The poster's case: about $125 billion of debt, around $260 billion of data-centre leases for 15 years or more, almost half the backlog from OpenAI, and a WSJ report that OpenAI is running about 20% under its revenue target. The top reply (150 points) agrees the market already prices this, with the stock down more than 60% from its high, and says Nvidia's risk is different: CUDA losing its moat as hyperscalers use their own chips. Others call Oracle \"basically a Neo Cloud\" and put CoreWeave first in line. The strongest objection is that Oracle's builds are already approved, and if OpenAI cannot pay, someone else will rent the capacity. The poster says Oracle reports on 14 December. thread Single source · the debt, lease and backlog figures and the earnings date are the poster's, not checked · see the tracker's circular-capex debate",
+              "status": "single-source",
+              "status_html": "<p>Single source · the debt, lease and backlog figures and the earnings date are the poster's, not checked · see the tracker's circular-capex debate</p>",
+              "updated": null,
+              "sources": [
+                "r/stocks"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "Nvidia threads draw more upvotes than any other topic, but replies are more partisan than analytical; the DOJ and CBS threads are mostly arguments about poli…",
+              "html": "<p>Nvidia threads draw more upvotes than any other topic, but replies are more partisan than analytical; the DOJ and CBS threads are mostly arguments about politics. Away from Nvidia, posters are asking what to own outside AI, and a 445-point post shorting Reddit stock drew a long argument. Both subs see Wednesday and Thursday as one event, not four.</p>",
+              "text": "Nvidia threads draw more upvotes than any other topic, but replies are more partisan than analytical; the DOJ and CBS threads are mostly arguments about politics. Away from Nvidia, posters are asking what to own outside AI, and a 445-point post shorting Reddit stock drew a long argument. Both subs see Wednesday and Thursday as one event, not four.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> stocks, investing (scan ran, 42 posts).",
+              "html": "<p><strong>Read:</strong> stocks, investing (scan ran, 42 posts). <strong>Sources checked:</strong> Federal Reserve (via search; no 9 December statement found at run time, and the press feed was not fetched because network commands need approval in an unattended run), BLS (November CPI on 10 December at 8:30 a.m. ET and PPI on 15 December, confirmed via search of the <a href=\"https://www.bls.gov/schedule/2026/12_sched.htm\" target=\"_blank\" rel=\"noopener noreferrer\">December schedule</a>), Treasury (<strong>failed</strong>: the par-curve page was not reached and no 8 December close was found in search). Also checked: Tesla's 8-K, CBS's Mellanox report, the Megaspeed indictment, Blanche's ABC interview, the House Intelligence hearing date and the NYT–Letterboxd deal.</p>",
+              "text": "Read: stocks, investing (scan ran, 42 posts). Sources checked: Federal Reserve (via search; no 9 December statement found at run time, and the press feed was not fetched because network commands need approval in an unattended run), BLS (November CPI on 10 December at 8:30 a.m. ET and PPI on 15 December, confirmed via search of the December schedule ), Treasury ( failed : the par-curve page was not reached and no 8 December close was found in search). Also checked: Tesla's 8-K, CBS's Mellanox report, the Megaspeed indictment, Blanche's ABC interview, the House Intelligence hearing date and the NYT–Letterboxd deal.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "bls.gov"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none found.",
+              "html": "<p><strong>Announced, not discussed:</strong> none found. The Fed's 9 December statement was not out when this ran.</p>",
+              "text": "Announced, not discussed: none found. The Fed's 9 December statement was not out when this ran. Reported from search, not the Fed's own page",
+              "status": "reported",
+              "status_html": "<p>Reported from search, not the Fed's own page</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> &quot;tsp&quot; is the Thrift Savings Plan, the federal retirement plan, in two personal-situation posts that this feed skips.",
+              "html": "<p><strong>Flagged terms set aside:</strong> &quot;tsp&quot; is the Thrift Savings Plan, the federal retirement plan, in two personal-situation posts that this feed skips. Also left out: a post on the South Korean won (5 comments), Bitcoin-as-delusion (opinion, 470 comments), Howard Hughes Holdings and Brookfield questions, a Sierra Madre mining post, and personal-allocation, broker and covered-call posts.</p>",
+              "text": "Flagged terms set aside: \"tsp\" is the Thrift Savings Plan, the federal retirement plan, in two personal-situation posts that this feed skips. Also left out: a post on the South Korean won (5 comments), Bitcoin-as-delusion (opinion, 470 comments), Howard Hughes Holdings and Brookfield questions, a Sierra Madre mining post, and personal-allocation, broker and covered-call posts.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "title": "Stocks & investing digest",
@@ -5359,26 +5662,12 @@
       "lead_html": null,
       "items": [
         {
-          "headline": "<strong>Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026.</strong>",
-          "html": "<p><strong>Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026.</strong> Nasdaq's sessions run 4 a.m.–8 p.m. and 9 p.m.–4 a.m. ET; the opening and closing crosses stay in regular hours. Tracked because r/stocks expects thin overnight books, wide spreads and limit-only orders at most brokers.</p>",
-          "text": "Nasdaq and NYSE Arca are both reported to launch 23-hour weekday trading on 6 December 2026. Nasdaq's sessions run 4 a.m.–8 p.m. and 9 p.m.–4 a.m. ET; the opening and closing crosses stay in regular hours. Tracked because r/stocks expects thin overnight books, wide spreads and limit-only orders at most brokers. Reported from Markets Media and Nasdaq's 23/5 page · the most recent confirmation found dates from September · 2026-11-15 · 2026-11-29: a search result describes NYSE Regulatory Memo RM-26-08 of 10 November confirming NYSE Arca's 6 December start, with an 8–9 p.m. ET pause Monday through Thursday; the PDF could not be read here · 2026-12-06: an r/stocks post restates the 9 p.m. Sunday start and adds limit orders only and a 20% overnight price band; the band was not checked. Delete after the launch",
-          "status": "reported",
-          "status_html": "<p>Reported from <a href=\"https://www.marketsmedia.com/nasdaq-aims-to-debut-23-5-trading-on-6-december-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Markets Media</a> and <a href=\"https://www.nasdaq.com/23-5-trading\" target=\"_blank\" rel=\"noopener noreferrer\">Nasdaq's 23/5 page</a> · the most recent confirmation found dates from September · 2026-11-15 · 2026-11-29: a search result describes NYSE Regulatory Memo RM-26-08 of 10 November confirming NYSE Arca's 6 December start, with an 8–9 p.m. ET pause Monday through Thursday; the PDF could not be read here · 2026-12-06: an r/stocks post restates the 9 p.m. Sunday start and adds limit orders only and a 20% overnight price band; the band was not checked. Delete after the launch</p>",
-          "updated": "2026-12-06",
-          "sources": [
-            "marketsmedia.com",
-            "nasdaq.com"
-          ],
-          "due": "2026-12-06",
-          "due_label": "launch"
-        },
-        {
           "headline": "<strong>Next Fed meeting: 8–9 December 2026. On 28 October the FOMC held the target range at 3.75–4.00% by 10–2, with Lisa Cook and Beth Hammack voting for a quarter-point hike.</strong>",
           "html": "<p><strong>Next Fed meeting: 8–9 December 2026. On 28 October the FOMC held the target range at 3.75–4.00% by 10–2, with Lisa Cook and Beth Hammack voting for a quarter-point hike.</strong> The statement says &quot;Inflation remains elevated.&quot; The September minutes said most officials expected &quot;another increase in the target range for the federal funds rate&quot; to &quot;likely be appropriate by year end&quot;, so December is the meeting the subs are watching.</p>",
-          "text": "Next Fed meeting: 8–9 December 2026. On 28 October the FOMC held the target range at 3.75–4.00% by 10–2, with Lisa Cook and Beth Hammack voting for a quarter-point hike. The statement says \"Inflation remains elevated.\" The September minutes said most officials expected \"another increase in the target range for the federal funds rate\" to \"likely be appropriate by year end\", so December is the meeting the subs are watching. Verified against the 28 October statement , the Fed's calendar and the September minutes · 2026-10-30 · 2026-12-06: a quarter-point hike is priced at about 95% per CME FedWatch in pasted CNBC text, and 99.6% per an r/investing poster; an r/stocks poster says all 93 economists in a Reuters poll expect it. The subs now treat the dot plot as the signal. Reported as pasted",
+          "text": "Next Fed meeting: 8–9 December 2026. On 28 October the FOMC held the target range at 3.75–4.00% by 10–2, with Lisa Cook and Beth Hammack voting for a quarter-point hike. The statement says \"Inflation remains elevated.\" The September minutes said most officials expected \"another increase in the target range for the federal funds rate\" to \"likely be appropriate by year end\", so December is the meeting the subs are watching. Verified against the 28 October statement , the Fed's calendar and the September minutes · 2026-10-30 · 2026-12-06: a quarter-point hike is priced at about 95% per CME FedWatch in pasted CNBC text, and 99.6% per an r/investing poster; an r/stocks poster says all 93 economists in a Reuters poll expect it. The subs now treat the dot plot as the signal. Reported as pasted · 2026-12-09: decision day; no statement was published when the run happened. An r/stocks poster puts the press conference at 11:30 a.m. PT and a hike at about 95% priced. Re-check the statement next run",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 28 October statement</a>, <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Fed's calendar</a> and <a href=\"https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the September minutes</a> · 2026-10-30 · 2026-12-06: a quarter-point hike is priced at about 95% per CME FedWatch in pasted CNBC text, and 99.6% per an r/investing poster; an r/stocks poster says all 93 economists in a Reuters poll expect it. The subs now treat the dot plot as the signal. Reported as pasted</p>",
-          "updated": "2026-12-06",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 28 October statement</a>, <a href=\"https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Fed's calendar</a> and <a href=\"https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the September minutes</a> · 2026-10-30 · 2026-12-06: a quarter-point hike is priced at about 95% per CME FedWatch in pasted CNBC text, and 99.6% per an r/investing poster; an r/stocks poster says all 93 economists in a Reuters poll expect it. The subs now treat the dot plot as the signal. Reported as pasted · 2026-12-09: decision day; no statement was published when the run happened. An r/stocks poster puts the press conference at 11:30 a.m. PT and a hike at about 95% priced. Re-check the statement next run</p>",
+          "updated": "2026-12-09",
           "sources": [
             "Federal Reserve"
           ],
@@ -5387,8 +5676,8 @@
         },
         {
           "headline": "<strong>October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%.</strong>",
-          "html": "<p><strong>October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%.</strong> BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. November jobs, released 4 December: payrolls −6,000 against +86,000 expected, unemployment 4.0%, September revised to +3,000 and October to +144,000. Next: November CPI on 10 December, November PPI on 15 December.</p>",
-          "text": "October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%. BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. November jobs, released 4 December: payrolls −6,000 against +86,000 expected, unemployment 4.0%, September revised to +3,000 and October to +144,000. Next: November CPI on 10 December, November PPI on 15 December. Verified against the BLS releases of 10 November (CPI) and 13 November (PPI) , and the dates against the BLS schedule · 2026-11-15 · 2026-12-03: the 4 December 8:30 a.m. ET jobs release reconfirmed via search of the BLS December schedule · 2026-12-06: November jobs Verified against the BLS release as quoted in search results",
+          "html": "<p><strong>October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%.</strong> BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. November jobs, released 4 December: payrolls −6,000 against +86,000 expected, unemployment 4.0%, September revised to +3,000 and October to +144,000. Next: November CPI on 10 December at 8:30 a.m. ET, November PPI on 15 December, December CPI on 13 January 2027.</p>",
+          "text": "October inflation ran hot again: CPI +0.4% and core +0.3% in the month; PPI +0.3% and 6.5% over the year, with final demand less foods, energy and trade +0.5% and 4.9%. BLS published no 12-month CPI rates for October, so any annual CPI figure quoted for the month is an estimate. September for comparison: CPI 3.7% annual and 0.6% monthly, core 2.6%; PPI 6.3% annual. October jobs, released 6 November: payrolls +165,000, unemployment 4.1%. October PCE, as pasted on 25 November, was 3.8% headline and 3.3% core (September, per BEA search results: 3.6% and 3.1%); the BEA release itself was not found. November jobs, released 4 December: payrolls −6,000 against +86,000 expected, unemployment 4.0%, September revised to +3,000 and October to +144,000. Next: November CPI on 10 December at 8:30 a.m. ET, November PPI on 15 December, December CPI on 13 January 2027. Verified against the BLS releases of 10 November (CPI) and 13 November (PPI) , and the dates against the BLS schedule · 2026-11-15 · 2026-12-03: the 4 December 8:30 a.m. ET jobs release reconfirmed via search of the BLS December schedule · 2026-12-06: November jobs Verified against the BLS release as quoted in search results",
           "status": "verified",
           "status_html": "<p><strong>Verified</strong> against the BLS releases of <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\" target=\"_blank\" rel=\"noopener noreferrer\">10 November (CPI)</a> and <a href=\"https://www.bls.gov/news.release/ppi.nr0.htm\" target=\"_blank\" rel=\"noopener noreferrer\">13 November (PPI)</a>, and the dates against the <a href=\"https://www.bls.gov/schedule/news_release/\" target=\"_blank\" rel=\"noopener noreferrer\">BLS schedule</a> · 2026-11-15 · 2026-12-03: the 4 December 8:30 a.m. ET jobs release reconfirmed via search of the <a href=\"https://www.bls.gov/schedule/2026/12_sched.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS December schedule</a> · 2026-12-06: November jobs <strong>Verified</strong> against the <a href=\"https://www.bls.gov/news.Release/empsit.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS release</a> as quoted in search results</p>",
           "updated": "2026-12-06",
@@ -5537,11 +5826,11 @@
         },
         {
           "headline": "<strong>Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&amp;P has put the 'AA' rating on downgrade watch.</strong>",
-          "html": "<p><strong>Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&amp;P has put the 'AA' rating on downgrade watch.</strong> CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November. On 4 December Nvidia filed a late-filing notice for its Q3 10-Q, disclosed material weaknesses in internal control over financial reporting, and said reliance on PwC's prior controls opinion should stop; it intends to file within the five-day extension. Commerce Secretary Lutnick is due before Senate Banking on 17 December, with a subpoena voted if he does not appear, per a CBS report as pasted.</p>",
-          "text": "Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&P has put the 'AA' rating on downgrade watch. CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November. On 4 December Nvidia filed a late-filing notice for its Q3 10-Q, disclosed material weaknesses in internal control over financial reporting, and said reliance on PwC's prior controls opinion should stop; it intends to file within the five-day extension. Commerce Secretary Lutnick is due before Senate Banking on 17 December, with a subpoena voted if he does not appear, per a CBS report as pasted. Verified for the resignation and interim arrangement against Nvidia's release · the WSJ account is Reported via Entrepreneur · the briefing request is Reported by Let's Data Science ; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the 8-K of 23 November ; the S&P watch (\"could downgrade within the next 90 days\", one notch) is Unconfirmed , as only a Reddit paste says it · 2026-12-03: in closed-door House interviews on 1–2 December Huang acknowledged for the first time that Nvidia chips were smuggled to China; Rep. Mast called it \"willful blindness\" and said General Counsel Tim Teter's testimony \"absolutely\" contradicted Huang's. Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Huang testifies publicly to the Senate Banking Committee on 3 December. Reported from CNBC and NBC News · 2026-12-06: the late 10-Q and material weaknesses are Reported, consistent across Axios and AP via AJC ; the NT 10-Q was not read on EDGAR; the 9 December deadline is from one outlet",
+          "html": "<p><strong>Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&amp;P has put the 'AA' rating on downgrade watch.</strong> CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November. On 4 December Nvidia filed a late-filing notice for its Q3 10-Q, disclosed material weaknesses in internal control over financial reporting, and said reliance on PwC's prior controls opinion should stop; it intends to file within the five-day extension. Commerce Secretary Lutnick is due before Senate Banking on 17 December, with a subpoena voted if he does not appear, per a CBS report as pasted. On 6 December Attorney General Blanche said on ABC the DOJ has no evidence Nvidia or Huang committed a crime. On 7 December CBS reported that Nvidia's 2020 Mellanox approval in China carried confidential conditions, including a promise not to onshore critical Mellanox technology to the US. A superseding indictment unsealed around 8 December names Megaspeed and adds Megaspeed executive Shuwei Shao to the case against former Super Micro staff; Nvidia is not charged. Huang appears before a closed House Intelligence Committee session on 10 December.</p>",
+          "text": "Jensen Huang resigned as Nvidia CEO on 12 November and was reinstated on 23 November; a pasted Reuters story says S&P has put the 'AA' rating on downgrade watch. CFO Colette Kress is interim CEO and keeps the CFO role; Harvey C. Jones is Chair; the board will consider internal and external candidates. The board's investigation, run by Joon H. Kim and Wachtell, Lipton, followed reports linking Huang to Alice Huang, a MegaSpeed executive, and reports of relationships with two Nvidia employees. A WSJ report of 13 November describes an August clash in which Kress questioned billions in chip-financing guarantees, including a 4.25 GW OpenAI Ohio phase capped at $105 billion. Nvidia guided Q3 revenue to about $108.0 billion, plus or minus 2%. Three House committee chairs proposed a closed-door briefing on 18 November. On 4 December Nvidia filed a late-filing notice for its Q3 10-Q, disclosed material weaknesses in internal control over financial reporting, and said reliance on PwC's prior controls opinion should stop; it intends to file within the five-day extension. Commerce Secretary Lutnick is due before Senate Banking on 17 December, with a subpoena voted if he does not appear, per a CBS report as pasted. On 6 December Attorney General Blanche said on ABC the DOJ has no evidence Nvidia or Huang committed a crime. On 7 December CBS reported that Nvidia's 2020 Mellanox approval in China carried confidential conditions, including a promise not to onshore critical Mellanox technology to the US. A superseding indictment unsealed around 8 December names Megaspeed and adds Megaspeed executive Shuwei Shao to the case against former Super Micro staff; Nvidia is not charged. Huang appears before a closed House Intelligence Committee session on 10 December. Verified for the resignation and interim arrangement against Nvidia's release · the WSJ account is Reported via Entrepreneur · the briefing request is Reported by Let's Data Science ; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the 8-K of 23 November ; the S&P watch (\"could downgrade within the next 90 days\", one notch) is Unconfirmed , as only a Reddit paste says it · 2026-12-03: in closed-door House interviews on 1–2 December Huang acknowledged for the first time that Nvidia chips were smuggled to China; Rep. Mast called it \"willful blindness\" and said General Counsel Tim Teter's testimony \"absolutely\" contradicted Huang's. Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Huang testifies publicly to the Senate Banking Committee on 3 December. Reported from CNBC and NBC News · 2026-12-06: the late 10-Q and material weaknesses are Reported, consistent across Axios and AP via AJC ; the NT 10-Q was not read on EDGAR; the 9 December deadline is from one outlet · 2026-12-09: no 10-Q filing found at run time. The CBS Mellanox report and the Megaspeed indictment are Reported via Benzinga and Courthouse News ; Blanche's remarks via ABC7 ; the 10 December hearing via Bloomberg Government",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> for the resignation and interim arrangement against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia's release</a> · the WSJ account is Reported via <a href=\"https://www.entrepreneur.com/business-news/months-before-his-fall-jensen-huang-called-his-cfo-a-deer-in-the-headlights\" target=\"_blank\" rel=\"noopener noreferrer\">Entrepreneur</a> · the briefing request is Reported by <a href=\"https://letsdatascience.com/news/house-chairs-ask-nvidia-ceo-jensen-huang-for-closed-door-bri-d3ca0fdc\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a>; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm\" target=\"_blank\" rel=\"noopener noreferrer\">8-K of 23 November</a>; the S&amp;P watch (&quot;could downgrade within the next 90 days&quot;, one notch) is <strong>Unconfirmed</strong>, as only a Reddit paste says it · 2026-12-03: in closed-door House interviews on 1–2 December Huang acknowledged for the first time that Nvidia chips were smuggled to China; Rep. Mast called it &quot;willful blindness&quot; and said General Counsel Tim Teter's testimony &quot;absolutely&quot; contradicted Huang's. Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Huang testifies publicly to the Senate Banking Committee on 3 December. Reported from <a href=\"https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374\" target=\"_blank\" rel=\"noopener noreferrer\">NBC News</a> · 2026-12-06: the late 10-Q and material weaknesses are Reported, consistent across <a href=\"https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q\" target=\"_blank\" rel=\"noopener noreferrer\">Axios</a> and <a href=\"https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/\" target=\"_blank\" rel=\"noopener noreferrer\">AP via AJC</a>; the NT 10-Q was not read on EDGAR; the 9 December deadline is from one outlet</p>",
-          "updated": "2026-12-06",
+          "status_html": "<p><strong>Verified</strong> for the resignation and interim arrangement against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition\" target=\"_blank\" rel=\"noopener noreferrer\">Nvidia's release</a> · the WSJ account is Reported via <a href=\"https://www.entrepreneur.com/business-news/months-before-his-fall-jensen-huang-called-his-cfo-a-deer-in-the-headlights\" target=\"_blank\" rel=\"noopener noreferrer\">Entrepreneur</a> · the briefing request is Reported by <a href=\"https://letsdatascience.com/news/house-chairs-ask-nvidia-ceo-jensen-huang-for-closed-door-bri-d3ca0fdc\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a>; whether it happens is unknown · 2026-11-15 · 2026-11-26: the reinstatement is Reported from a search result of the <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm\" target=\"_blank\" rel=\"noopener noreferrer\">8-K of 23 November</a>; the S&amp;P watch (&quot;could downgrade within the next 90 days&quot;, one notch) is <strong>Unconfirmed</strong>, as only a Reddit paste says it · 2026-12-03: in closed-door House interviews on 1–2 December Huang acknowledged for the first time that Nvidia chips were smuggled to China; Rep. Mast called it &quot;willful blindness&quot; and said General Counsel Tim Teter's testimony &quot;absolutely&quot; contradicted Huang's. Senators Warren and Wyden asked whether Nvidia changed its accounting to hide dealings with a suspected smuggler. Huang testifies publicly to the Senate Banking Committee on 3 December. Reported from <a href=\"https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374\" target=\"_blank\" rel=\"noopener noreferrer\">NBC News</a> · 2026-12-06: the late 10-Q and material weaknesses are Reported, consistent across <a href=\"https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q\" target=\"_blank\" rel=\"noopener noreferrer\">Axios</a> and <a href=\"https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/\" target=\"_blank\" rel=\"noopener noreferrer\">AP via AJC</a>; the NT 10-Q was not read on EDGAR; the 9 December deadline is from one outlet · 2026-12-09: no 10-Q filing found at run time. The CBS Mellanox report and the Megaspeed indictment are Reported via <a href=\"https://www.benzinga.com/node/63932685\" target=\"_blank\" rel=\"noopener noreferrer\">Benzinga</a> and <a href=\"https://www.courthousenews.com/doj-names-megaspeed-in-new-nvidia-chip-smuggling-indictment/\" target=\"_blank\" rel=\"noopener noreferrer\">Courthouse News</a>; Blanche's remarks via <a href=\"https://abc7news.com/20074087/\" target=\"_blank\" rel=\"noopener noreferrer\">ABC7</a>; the 10 December hearing via <a href=\"https://news.bgov.com/bloomberg-government-news/nvidias-huang-to-brief-house-intelligence-committee-next-week\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg Government</a></p>",
+          "updated": "2026-12-09",
           "sources": [
             "nvidianews.nvidia.com",
             "entrepreneur.com",
@@ -5550,7 +5839,11 @@
             "CNBC",
             "nbcnews.com",
             "axios.com",
-            "ajc.com"
+            "ajc.com",
+            "benzinga.com",
+            "courthousenews.com",
+            "abc7news.com",
+            "news.bgov.com"
           ],
           "due": "2026-12-09",
           "due_label": "extended 10-Q deadline, per one outlet"
@@ -5623,6 +5916,20 @@
           "due_label": "poster's earliest restart for the Jemena works"
         },
         {
+          "headline": "<strong>The New York Times Company agreed on 7 December to buy Letterboxd for $330 million in cash, with closing expected in the first quarter of 2027.</strong>",
+          "html": "<p><strong>The New York Times Company agreed on 7 December to buy Letterboxd for $330 million in cash, with closing expected in the first quarter of 2027.</strong> Letterboxd stays a standalone product run from Auckland; reports put the price at about 22 times projected 2026 earnings of $15 million.</p>",
+          "text": "The New York Times Company agreed on 7 December to buy Letterboxd for $330 million in cash, with closing expected in the first quarter of 2027. Letterboxd stays a standalone product run from Auckland; reports put the price at about 22 times projected 2026 earnings of $15 million. Verified against TechCrunch and Axios coverage of the announcement · the earnings multiple is Reported · 2026-12-09",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a> and <a href=\"https://www.axios.com/2026/12/07/new-york-times-nyt-acquires-letterboxd\" target=\"_blank\" rel=\"noopener noreferrer\">Axios</a> coverage of the announcement · the earnings multiple is Reported · 2026-12-09</p>",
+          "updated": "2026-12-09",
+          "sources": [
+            "TechCrunch",
+            "axios.com"
+          ],
+          "due": "2027-03-31",
+          "due_label": "expected closing, \"first quarter of 2027\""
+        },
+        {
           "headline": "<strong>MSCI has frozen upward index changes for Turkish equities and set June 2027 as the checkpoint for a possible reclassification consultation.</strong>",
           "html": "<p><strong>MSCI has frozen upward index changes for Turkish equities and set June 2027 as the checkpoint for a possible reclassification consultation.</strong> The freeze stops additions to the Turkey IMI, increases to foreign inclusion factors and share counts, and moves up a size segment; nothing is removed. MSCI cites free-float estimates, beneficial-ownership transparency and possible coordinated trading through funds affiliated with smaller listed companies. A downgrade to Frontier or Standalone would be considered at the 2027 annual review, not automatically.</p>",
           "text": "MSCI has frozen upward index changes for Turkish equities and set June 2027 as the checkpoint for a possible reclassification consultation. The freeze stops additions to the Turkey IMI, increases to foreign inclusion factors and share counts, and moves up a size segment; nothing is removed. MSCI cites free-float estimates, beneficial-ownership transparency and possible coordinated trading through funds affiliated with smaller listed companies. A downgrade to Frontier or Standalone would be considered at the 2027 annual review, not automatically. Verified against Reuters and CNBC coverage of MSCI's 15 October announcement · MSCI's own release page returned HTTP 403 · 2026-10-18",
@@ -5663,16 +5970,17 @@
           "due_label": null
         },
         {
-          "headline": "<strong>The SpaceX and Tesla boards have each formed a special committee of independent directors to study a merger, and neither has agreed anything.</strong>",
-          "html": "<p><strong>The SpaceX and Tesla boards have each formed a special committee of independent directors to study a merger, and neither has agreed anything.</strong> Musk disclosed it on SpaceX's 20 October earnings call, said he is recused as a conflicted party, and said a Tesla deal would need &quot;a 50% vote of all shares -- not just those who vote,&quot; which he called &quot;quite a high hurdle.&quot; Tesla lists seven independent directors and SpaceX six, with Ira Ehrenpreis on both boards. CNBC described the prospective combination as a $3.5 trillion merger. No filing, agreement or exchange ratio exists. r/stocks claims Musk would hold around 32% of shares and over 50% of voting power in the merged company; that is unchecked.</p>",
-          "text": "The SpaceX and Tesla boards have each formed a special committee of independent directors to study a merger, and neither has agreed anything. Musk disclosed it on SpaceX's 20 October earnings call, said he is recused as a conflicted party, and said a Tesla deal would need \"a 50% vote of all shares -- not just those who vote,\" which he called \"quite a high hurdle.\" Tesla lists seven independent directors and SpaceX six, with Ira Ehrenpreis on both boards. CNBC described the prospective combination as a $3.5 trillion merger. No filing, agreement or exchange ratio exists. r/stocks claims Musk would hold around 32% of shares and over 50% of voting power in the merged company; that is unchecked. Verified for the committees, the recusal and the vote threshold against TechCrunch , NBC News and Euronews · the ownership and voting figures are Unconfirmed · 2026-10-21",
+          "headline": "<strong>Tesla and SpaceX ended their merger talks on 7 December after their special committees could not agree on terms, including valuation, and both committees were dissolved.</strong>",
+          "html": "<p><strong>Tesla and SpaceX ended their merger talks on 7 December after their special committees could not agree on terms, including valuation, and both committees were dissolved.</strong> As posted, Tesla closed −10.36% and SpaceX −2.89% that day. Kept for one more run because some posters expect talks to resume; delete next run if nothing is filed. Background follows. The SpaceX and Tesla boards had each formed a special committee of independent directors to study a merger. Musk disclosed it on SpaceX's 20 October earnings call, said he is recused as a conflicted party, and said a Tesla deal would need &quot;a 50% vote of all shares -- not just those who vote,&quot; which he called &quot;quite a high hurdle.&quot; Tesla lists seven independent directors and SpaceX six, with Ira Ehrenpreis on both boards. CNBC described the prospective combination as a $3.5 trillion merger. No filing, agreement or exchange ratio exists. r/stocks claims Musk would hold around 32% of shares and over 50% of voting power in the merged company; that is unchecked.</p>",
+          "text": "Tesla and SpaceX ended their merger talks on 7 December after their special committees could not agree on terms, including valuation, and both committees were dissolved. As posted, Tesla closed −10.36% and SpaceX −2.89% that day. Kept for one more run because some posters expect talks to resume; delete next run if nothing is filed. Background follows. The SpaceX and Tesla boards had each formed a special committee of independent directors to study a merger. Musk disclosed it on SpaceX's 20 October earnings call, said he is recused as a conflicted party, and said a Tesla deal would need \"a 50% vote of all shares -- not just those who vote,\" which he called \"quite a high hurdle.\" Tesla lists seven independent directors and SpaceX six, with Ira Ehrenpreis on both boards. CNBC described the prospective combination as a $3.5 trillion merger. No filing, agreement or exchange ratio exists. r/stocks claims Musk would hold around 32% of shares and over 50% of voting power in the merged company; that is unchecked. Verified for the committees, the recusal and the vote threshold against TechCrunch , NBC News and Euronews · the ownership and voting figures are Unconfirmed · 2026-10-21 · 2026-12-09: the end of talks is Verified against Tesla's 8-K of 7 December as quoted in a search result; the share moves are as posted",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> for the committees, the recusal and the vote threshold against <a href=\"https://techcrunch.com/2026/10/20/spacex-and-tesla-boards-form-special-committees-to-review-merger/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a>, <a href=\"https://www.nbcnews.com/business/business-news/elon-musk-spacex-tesla-merger-rcna604685\" target=\"_blank\" rel=\"noopener noreferrer\">NBC News</a> and <a href=\"https://www.euronews.com/2026/10/21/elon-musk-backs-spacex-tesla-merger-as-rocket-firm-turns-profit\" target=\"_blank\" rel=\"noopener noreferrer\">Euronews</a> · the ownership and voting figures are <strong>Unconfirmed</strong> · 2026-10-21</p>",
-          "updated": "2026-10-21",
+          "status_html": "<p><strong>Verified</strong> for the committees, the recusal and the vote threshold against <a href=\"https://techcrunch.com/2026/10/20/spacex-and-tesla-boards-form-special-committees-to-review-merger/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a>, <a href=\"https://www.nbcnews.com/business/business-news/elon-musk-spacex-tesla-merger-rcna604685\" target=\"_blank\" rel=\"noopener noreferrer\">NBC News</a> and <a href=\"https://www.euronews.com/2026/10/21/elon-musk-backs-spacex-tesla-merger-as-rocket-firm-turns-profit\" target=\"_blank\" rel=\"noopener noreferrer\">Euronews</a> · the ownership and voting figures are <strong>Unconfirmed</strong> · 2026-10-21 · 2026-12-09: the end of talks is <strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Tesla's 8-K of 7 December</a> as quoted in a search result; the share moves are as posted</p>",
+          "updated": "2026-12-09",
           "sources": [
             "TechCrunch",
             "nbcnews.com",
-            "euronews.com"
+            "euronews.com",
+            "SEC filing"
           ],
           "due": null,
           "due_label": null
